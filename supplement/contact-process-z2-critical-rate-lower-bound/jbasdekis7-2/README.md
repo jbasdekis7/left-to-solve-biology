@@ -8,6 +8,14 @@ Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\ch
 
 The [large certificate and its replay instructions](large/README.md) give **$c\ge0.39930092684597$**. The compressed witness contains the multipliers and choices for 9,621,809 nonempty shapes. Run `bash large/replay.sh` to recompute the dual sign and the endpoint obtained from the occupation integral. A fresh local run took 12 minutes 30 seconds including compilation and tests. This is a larger calculation outside the time and language limits of the formal three-file submission.
 
+## Survival at 21/40
+
+The [three-color quotient](upper/colors/colors_packet.md) gives **$c\le 21/40=0.525$**, improving the marked-pair bound below. A row is one diagonal of the square lattice. Keeping one representative of each of three colors gives a process on a cylinder whose transitions have explicit rates. The retained process stays inside the original one. From a singleton its survival probability at this rate is at least
+$$
+ \frac{13906907198441536527639344137}{50000000000000000000000000000}>0.2781.
+$$
+Run `python3 -IS upper/colors/colors_compact.py` for a [standalone integer replay](upper/colors/colors_compact.py) or `bash upper/colors/check.sh` for the other two checks and seven invalid inputs as well. This uses the transfer arguments and precedents cited below.
+
 ## A quantitative bound near the transition
 
 The [unique-cut proof](quantitative.md) gives a further estimate that uses no numerical input. With $h=1-\lambda/c$ tending to zero from above, it gives

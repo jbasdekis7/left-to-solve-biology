@@ -1,0 +1,14 @@
+marked check rejected product
+marked cross rejected negative right product
+vacuum check rejected vacuum gauge
+vacuum cross rejected F_00
+invalid_basis check rejected row ratio
+invalid_basis cross rejected product outside cone
+transfer check rejected product
+transfer cross rejected negative right product
+gauge check rejected central pairing
+gauge cross rejected negative pairing
+lower_rate check rejected central pairing
+lower_rate cross rejected negative pairing
+fewer_neighbors check rejected central pairing
+fewer_neighbors cross rejected negative pairing
