@@ -4,6 +4,10 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## Critical population and near-critical amplitudes
+
+Under a [square-integrable operator norm condition](networks/YAGLOM.md), which holds for the nonunimodular examples, the critical survival probability from $x$ is asymptotic to $2h_x/(vt)$. Given survival to time $t$, the population divided by $t$ approaches an exponential distribution with mean $mv/2$. The same three population averages $m,l,v$ and harmonic function $h$ give the leading constants for survival just above the threshold and susceptibility just below it. The argument allows finitely many vertex types. This hypothesis has not been established here for the square lattice.
+
 ## Effective bounds from a nonunimodular action
 
 The [finite tests and estimates](networks/QUASI.md) give a terminating search for a pair of rational rates strictly between global and local survival thresholds. With the stated effective graph data one also obtains computable constants in the $1/t$ critical survival bound and the two-sided near-critical estimates. The [literature discussion](networks/NETWORKS-PRIOR.md) describes earlier results for trees, sufficiently expanding graphs and independent percolation, and identifies the part of the more general question left open.
