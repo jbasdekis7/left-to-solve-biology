@@ -70,6 +70,10 @@ The [harmonic function and finite tests](networks/GROWTH.md) apply to infinite c
 
 The paper gives two sources of these bounds. For the square lattice one can use decay of the probability of reaching a distant boundary. On unimodular graphs with a uniform volume expansion bound, transport of the expected number of occupied sites gives the growth directly. This yields critical extinction and finite rational tests with a prescribed relative error, for instance on products of a regular tree and an integer lattice. The threshold is for global survival.
 
+## The probability of reaching a distant point or plane
+
+[Renewal at integer times](ORNSTEIN.md) gives asymptotic formulas for the occupation integral and probability of ever reaching a site at large distance, uniformly in direction on $\mathbb Z^d$. For a fixed subcritical rate, the probability of leaving the open square of radius $l$ from its center is $4C_\lambda e^{-\theta l}(1+O(e^{-\epsilon l}))$, where $a(\theta e_1)=\lambda$. This identifies the decay parameter of the square-exit test with the root found by the paired polynomials. No uniformity in the distance to criticality is assumed.
+
 ## The first rate with a nonexponential return tail
 
 Start from one site and count updates on occupied sources, including blocked arrows. Let $f_n(\lambda)$ be the probability that the first positive return to a singleton occurs at update $n$. On any infinite connected transitive graph of bounded degree, the [radius of convergence](RENEWAL.md) of $\sum_n f_n(\lambda)z^n$ first reaches one at the critical rate. On the square lattice it stays one thereafter.
