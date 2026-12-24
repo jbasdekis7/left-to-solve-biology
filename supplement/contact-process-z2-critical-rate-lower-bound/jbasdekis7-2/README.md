@@ -22,6 +22,14 @@ $$
 $$
 The correction adds a difference between successive terms whose total is zero. It allows the local inequalities to depend on the colors of an additional row. The [standalone integer check](upper/scalar/scalar512_compact.py) handles 47,287,440 pairings representing all $16^7$ row contexts. Run `python3 -IS upper/scalar/scalar512_compact.py`. The [source archive](upper/scalar/scalar512_source.zip) includes two more checks, nine negative controls and the witness construction. The earlier four-color bound below uses a different certificate.
 
+## A second exact expansion from below
+
+For each box radius $R$, take the first positive zero $b_R$ of the determinant of the finite matrix in [the moving-box proof](KINETIC-RATE.md). Then $b_R$ increases to $c$ and
+$$
+ c=b_1+\sum_{R\ge1}(b_{R+1}-b_R).
+$$
+The proof gives an explicit error using a decision tree on time slices and the spatial contraction below. It also gives a direct subcritical survival estimate. The [integer calculation](kinetic_first.py) for the first radius verifies 52 polynomial coefficients and all 256 states for each of three choices of the walk rule. For instance, leaving the old site occupied at every jump gives $0.359026597301<b_1<0.359026597302$. The upper endpoint in this calculation bounds the first term alone. Run `python3 -IS kinetic_first.py` and compare [the log](kinetic_first.log).
+
 ## A branching factor and an exact collision correction
 
 In dimension $d$, let $M(t)$ be the expected population from one seed and let $q=2d\lambda$. In the [walk representation](kinetic/KINETIC.md) an auxiliary set $W$ evolves alongside a walk $X$ until their first collision at time $\tau$. Then
