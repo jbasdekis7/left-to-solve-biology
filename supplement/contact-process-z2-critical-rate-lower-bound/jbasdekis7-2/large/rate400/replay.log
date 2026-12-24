@@ -1,0 +1,31 @@
+Rate 2/5 maximum size 16 span 12 cutoff 92 scale 65536 flags 62
+Independent coefficient table SHA-256 26c06b8723b9072510fda83ce5361b843c3dd11f859f837564985032772fa79c
+generated 29330255 nonempty shapes
+Signed numerators SHA-256 07a573ce9b498462ab1b96bc7bde42360484269ec039c27faf6cfdeb834c4936
+layer 1 rows 1 exterior 0 CPU time 70s
+layer 2 rows 31 exterior 9 CPU time 70s
+layer 3 rows 410 exterior 614 CPU time 70s
+layer 4 rows 5622 exterior 13645 CPU time 70s
+layer 5 rows 45272 exterior 153249 CPU time 73s
+layer 6 rows 242658 exterior 985132 CPU time 87s
+layer 7 rows 894760 exterior 4080588 CPU time 149s
+layer 8 rows 2369074 exterior 11666477 CPU time 328s
+layer 9 rows 4572575 exterior 23880726 CPU time 747s
+layer 10 rows 6464713 exterior 35467715 CPU time 1508s
+layer 11 rows 6630637 exterior 38237991 CPU time 2443s
+layer 12 rows 4834227 exterior 29585262 CPU time 3103s
+layer 13 rows 2402543 exterior 15898364 CPU time 3489s
+layer 14 rows 747853 exterior 5453733 CPU time 3616s
+layer 15 rows 116933 exterior 957990 CPU time 3637s
+layer 16 rows 2946 exterior 33566 CPU time 3637s
+deletions 307174169 arrows 841048412 exterior 166415061
+mono 41 pair 164778710 triple 1636310 zero columns omitted 0
+pair mode 0 0 mode 1 0 mode 2 0 mode 3 145668885
+relaxations 256868309 direct arrows 136952411 indirect arrows 182233646 twice 2
+row mass 22043853828868520 exterior mass 23959901055138673
+positive row mass 17100778810673539 positive boundary mass 42447999610579922
+tested exterior mass 23768213303622215 tested vacancy mass 236994270999249890
+rate 2/5 mass 2203160694973969 charge 26923135363 two singleton hits 26284749610 upper -458366320572285194
+charge x8 215385082904 upper x8 -3666930564578281552
+Strictly negative upper sum verified
+Peak checker RSS in KiB 1923072

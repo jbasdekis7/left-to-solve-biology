@@ -183,6 +183,15 @@ These are analytic proofs for review. The powers are successive lower estimates 
 
 The [additional comparison](large/history/MEMORY.md) uses the conditional number of vacant boundary incidences after one activation or one extra vacancy. The [extended checker and small examples](large/history/README.md) verify these coefficients in the same binary format. This method is available for future searches. The lower bounds below retain the version of the calculation used for each witness.
 
+## Extinction at two fifths
+
+The [large signed calculation and all inputs](large/rate400/README.md) give
+$$
+ c\ \ge\ \frac{8713996352659603077318951321762}{21779234387058253488372378304405}
+ > 0.40010572446190 .
+$$
+The independent integer checker obtains a strictly negative sum at $2/5$ on 29,330,255 nonempty shape classes. At that rate the expected time to extinction from one site is less than 799, and the expected integral of the population is less than 8,651. The [two-rate estimate](meeting/ORBIT.md) gives the larger endpoint. The [full replay](large/replay400.sh) includes four compressed parts, invalid controls and the labeled 13-site verification. This exceeds the ordinary time allowance for a desk packet. The public candidate files are unchanged.
+
 ## A reproducible larger lower bound on the square lattice
 
 The [large certificate and its replay instructions](large/README.md) give **$c\ge0.39930092684597$**. The compressed witness contains the multipliers and choices for 9,621,809 nonempty shapes. Run `bash large/replay.sh` to recompute the dual sign and the endpoint obtained from the occupation integral. A fresh local run took 12 minutes 30 seconds including compilation and tests. This is a larger calculation outside the time and language limits of the formal three-file submission.

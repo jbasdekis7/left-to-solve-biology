@@ -79,13 +79,18 @@ def source(log, path):
 
 def main():
     log, archive, table_name = sys.argv[1:]
-    assert table_name in ("square.json", "wide.json")
+    assert table_name in ("square.json", "wide.json", "c400.json", "sx400.json.xz", "orc400.json.xz")
     rate, x = source(Path(log).read_text(), Path(archive))
     check_pair()
-    table = json.loads((BASE/"meeting"/table_name).read_text())
-    b, g = check(table)
-    assert run(table_name) == (b, g)
-    lo, hi = Q(table["lo"]), Q(table["hi"])
+    if table_name in ("sx400.json.xz", "orc400.json.xz"):
+        from diamond import run as compare
+        b, g = compare(table_name)
+        lo, hi = Q(2, 5), Q(1601, 4000)
+    else:
+        table = json.loads((BASE/"meeting"/table_name).read_text())
+        b, g = check(table)
+        assert run(table_name) == (b, g)
+        lo, hi = Q(table["lo"]), Q(table["hi"])
     assert max(lo, Q(7979, 20000)) <= rate <= Q(2, 5) and rate < hi
     j = b*x+g
     assert b > 0 and j > 1
@@ -93,8 +98,12 @@ def main():
     print("Upper bound on unique-intersection term", j)
     floor = int(endpoint*10**14)
     print("Lower endpoint", endpoint, "rounded down", f"{floor//10**14}.{floor%10**14:014d}")
-    if rate == Q(3993, 10000):
+    if rate == Q(3993, 10000) and table_name == "square.json":
         assert endpoint >= Q("0.39930092684597")
+    if rate == Q(2, 5) and table_name == "sx400.json.xz":
+        assert endpoint > Q(4001, 10000)
+    if rate == Q(2, 5) and table_name == "orc400.json.xz":
+        assert endpoint > Q("0.40010572446190")
 
 
 if __name__ == "__main__":
