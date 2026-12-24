@@ -4,6 +4,10 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## Directed networks with a hyperbolic quotient
+
+The [gap proof for hyperbolic quotients](networks/HYPER-QUOTIENT.md) and its [directed extension](networks/DIRECTED-QUOTIENT.md) allow infinite fibers and unequal edge and recovery rates under the stated invariance assumptions. This includes a finite-index subgroup mapping onto a non-elementary hyperbolic group. With computable labeled balls and a certified thin-triangle constant in the quotient, [the finite search](networks/QUOTIENT-TEST.md) produces a rigorous interval of any prescribed width without needing a numerical estimate of the gap in advance.
+
 ## Exponential convergence for directed populations
 
 [An extra-site coupling](networks/EXPONENTIAL.md) proves exponential convergence of normalized expectations in a neighborhood of zero growth satisfying the one-time norm test. The old population keeps its own clocks, and corrections involve only the size of descendants of the added site. This applies to the means from every finite starting set with a common relative error bound. It also gives a Poisson equation with an exponential estimate averaged over updates.
