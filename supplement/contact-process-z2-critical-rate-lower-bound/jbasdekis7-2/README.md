@@ -4,6 +4,10 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## Derivatives of the growth rate
+
+On a directed graph with finitely many vertex types, write $r$ for the exponential growth rate of the expected population. If the squared operator norm of the time-$T$ connection matrix is less than $e^{rT}$ for some $T>0$, the [growth theorem](networks/EIGEN.md) gives a unique invariant dual eigenmeasure up to scale, convergence from counting measure on singletons, and continuous derivatives of $r$. Every arrow-rate derivative is strictly positive and each recovery-rate derivative strictly negative. On Cayley graphs it gives a formula in terms of intersections. These results address parts of Swart's first two questions under the displayed condition, including an open neighborhood of criticality on the nonunimodular examples.
+
 ## Effective approximation of the amplitudes
 
 A [quantitative averaging argument](networks/RATES.md) makes the constants of the population theorem computable from finite graph balls, a computable threshold, the number of vertex types and a strict one-time operator estimate. It gives a power bound on the error of three finite-time averages, uniformly over all nonempty finite starting sets.
