@@ -4,6 +4,10 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## Effective bounds from a nonunimodular action
+
+The [finite tests and estimates](networks/QUASI.md) give a terminating search for a pair of rational rates strictly between global and local survival thresholds. With the stated effective graph data one also obtains computable constants in the $1/t$ critical survival bound and the two-sided near-critical estimates. The [literature discussion](networks/NETWORKS-PRIOR.md) describes earlier results for trees, sufficiently expanding graphs and independent percolation, and identifies the part of the more general question left open.
+
 ## Survival without repeated returns
 
 For a symmetric contact process on a graph with a nonunimodular finite-orbit action, the [tilted susceptibility proof](networks/TILT.md) gives a strict separation $c<c_{\rm loc}$ between global survival and repeated returns to the starting site. Weighting the connection probabilities by any strictly intermediate power of the modular function makes their integral finite even slightly above $c$. The proof uses the upward reach of the process, controls collisions between attempts and then splits paths at the highest level visited. It adapts ideas from Hutchcroft's work on independent percolation.
