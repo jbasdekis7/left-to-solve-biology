@@ -4,6 +4,10 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## Effective approximation of the amplitudes
+
+A [quantitative averaging argument](networks/RATES.md) makes the constants of the population theorem computable from finite graph balls, a computable threshold, the number of vertex types and a strict one-time operator estimate. It gives a power bound on the error of three finite-time averages, uniformly over all nonempty finite starting sets.
+
 ## Critical population and near-critical amplitudes
 
 Under a [square-integrable operator norm condition](networks/YAGLOM.md), which holds for the nonunimodular examples, the critical survival probability from $x$ is asymptotic to $2h_x/(vt)$. Given survival to time $t$, the population divided by $t$ approaches an exponential distribution with mean $mv/2$. The same three population averages $m,l,v$ and harmonic function $h$ give the leading constants for survival just above the threshold and susceptibility just below it. The argument allows finitely many vertex types. This hypothesis has not been established here for the square lattice.
