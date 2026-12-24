@@ -4,6 +4,10 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## A smooth threshold from two population means
+
+Under the one-time norm test at zero growth, [the critical surface](networks/SMOOTH.md) has derivatives of every order with a Gevrey-two bound. Equating expected population sizes at times $n$ and $2n$ gives local roots converging exponentially fast in every fixed derivative. The first root of a finite polynomial of degree $O(n^3)$ in the trial rate works as well. The number of states can still be large and the exponential constants here depend on the parameter patch.
+
 ## Directed networks with a hyperbolic quotient
 
 The [gap proof for hyperbolic quotients](networks/HYPER-QUOTIENT.md) and its [directed extension](networks/DIRECTED-QUOTIENT.md) allow infinite fibers and unequal edge and recovery rates under the stated invariance assumptions. This includes a finite-index subgroup mapping onto a non-elementary hyperbolic group. With computable labeled balls and a certified thin-triangle constant in the quotient, [the finite search](networks/QUOTIENT-TEST.md) produces a rigorous interval of any prescribed width without needing a numerical estimate of the gap in advance.
