@@ -130,6 +130,16 @@ $$
 $$
 The test records a pair of times and sites through which all successful paths pass, one on each side of an interval. Its mixed change upon deleting two potential crossing sites can have either sign. A negative contribution forces an interval without any unique cut. Accounting for those intervals across groups of scales improves the bound. A power strictly above one in $1/h$ remains open.
 
+## Counting when two sites intercept every path
+
+A [density tail bound](tail.md) yields the following stronger version for every fixed $k\ge2$, where $\rho=(3-\sqrt5)/2$,
+$$
+ \lim_{h\downarrow0}
+ \frac{h\chi_\lambda}{(\log(1/h))^\rho\mathcal L_k(1/h)^{1-\rho}}
+ =\infty .
+$$
+On any admissible diagram the mass of crossings with at least a fraction $d$ of unique times is at most $C / ((\log T)d^{1/\rho})$. The proof uses two facts about the negative terms in the mixed estimate. The pairs of times that can produce them have restricted geometry. Randomly retaining half the sites at one end can turn a two-site interception into a unique cut on a shorter interval, where the same estimate applies by induction.
+
 ## A local calculation at 0.39896
 
 The [updated lower proof](local960/README.md) gives $c\ge 4987/12500$ on the square lattice. The [standalone calculation](local960/run.py) and a [separate integer replay](local960/replay.log) gave $U=-50217619338542454115$. This local trial used a file-backed working array. We have not certified its resource use in the official sandbox. It is separate from both the formal candidate and the quick checks below.
