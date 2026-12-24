@@ -16,6 +16,21 @@ $$
 $$
 Here $C_1,C_2>0$ are constants independent of $h$. In particular $h\chi_\lambda$ diverges. The [explicit bound below](meeting/critical.md) continues to apply throughout its specified interval. This new argument uses the same two-rate identity, then pairs of unique cuts in a common graphical construction. It is an analytic argument for review. The local programs below concern the preceding finite-window calculations only.
 
+The [one-dimensional refinement](tubes.md) raises the power $9/8$ by some strictly positive amount. The proof uses a sublinear bound on spatial displacement. At the critical rate itself, the [finite-time argument](critical-time.md) gives
+$$
+ \frac1t\int_0^t\mathbb E_c^{\{0\}}|\xi_s|\,ds\ \ge \begin{cases}
+ b_1\log t & (d=1),\\
+ b_2\log\log t & (d=2)
+ \end{cases}
+$$
+for positive constants and large $t$. This is an average over time and makes no pointwise growth claim.
+
+## A local calculation at 0.39896
+
+The [updated lower proof](local960/README.md) gives $c\ge 4987/12500$ on the square lattice. The [standalone calculation](local960/run.py) and a [separate integer replay](local960/replay.log) gave $U=-50217619338542454115$. This local trial used a file-backed working array. We have not certified its resource use in the official sandbox. It is separate from both the formal candidate and the quick checks below.
+
+The deduction in the last section also applies here, with $p=4987$, $q=12500$, $D_0=2^{18}$, $C_2=84873616546$, $s=48972076747=\lfloor577C_2/1000\rfloor$ and $\sum_X |X|h_X=4465648510874852$. Undo the original saving before applying the adjacent-pair identity. The [arithmetic](reference.py) using [these totals](local960/consequence.log) gives $c\ge0.39896313965275$. To check the implication one needs only the raw charge, the eligibility criterion, the signed array and the two local inequalities. The auxiliary intermediate estimates in the log are unnecessary.
+
 ## Results
 
 1. [Counting unique intersections](meeting/README.md) of an evolving set and an independent stationary set gives an exact comparison between two rates. The chance of no other intersection when two distinguished occupied sites are identified is $\mu/((\mu-\lambda)\chi_\lambda)$. The first law comes from the population integral at $\lambda$ and the second from a nontrivial symmetric stationary law at $\mu>\lambda$.

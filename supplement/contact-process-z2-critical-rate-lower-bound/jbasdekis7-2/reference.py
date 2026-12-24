@@ -25,3 +25,21 @@ assert J>1
 endpoint=min(Q(2,5),l*J/(J-1))
 print("Lower endpoint from the reference totals",endpoint)
 assert endpoint>=Q("0.39895409761610")
+
+p,q=4987,12500
+eligible=84873616546
+saving=577*eligible//1000
+assert saving==48972076747 and 86018574874-saving==37046498127
+weighted=2*6344218877669317-8222789244463782
+assert weighted==4465648510874852
+l=Q(p,q)
+assert Q(7979,20000)<=l<Q(2,5)
+raw=-50217619338542454115+p*D*saving
+adjustment=Q(q*D*eligible,4)
+assert raw-adjustment==-55724296148325766499
+X=(q*D*weighted+adjustment)/(adjustment-raw)
+J=b*X+g
+assert J>1
+endpoint=min(Q(2,5),l*J/(J-1))
+print("Conditional on the 0.39896 replay values, X <=",X,"lower endpoint",endpoint)
+assert endpoint>=Q("0.39896313965275")

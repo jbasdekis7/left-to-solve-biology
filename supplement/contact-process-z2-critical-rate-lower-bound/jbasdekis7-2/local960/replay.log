@@ -1,0 +1,82 @@
+Adjacent 45 size-edge classes, susceptibility at 39/100 >= 26124023/2000000 ratio <= 88372069/208992184
+Nonadjacent 0 common neighbors, 100 states, 55 orbits, source 3/12500000
+Nonadjacent 1 common neighbors, 128 states, 72 orbits, source 1/5000000
+Nonadjacent 2 common neighbors, 108 states, 63 orbits, source 9/50000000
+Activation layers 3 to 11, 577/1000 saving on two distinct hits
+Rate 4987/12500 direct limit 13 lookup entries 6031
+Signed numerators SHA-256 44678f33abd2f2863469c67fb29e23c2a2a89090ac2f6754b9c5adc8f5d597ab
+Lookup SHA-256 58977909e3888b49f14fb9034b5c10184b08d7a917935ff1328f1df7ac50bc4c
+Pair rows 1674 predecessors CacheInfo(hits=865801, misses=58509, maxsize=150000, currsize=58509)
+generated 3214445 nonempty shapes
+choices 1 changed 0 nonsingleton 0 ordinary cuts 0 changed cuts 0
+layer 1  rows 1  exterior 0  CPU time 5s
+choices 2 changed 0 nonsingleton 0 ordinary cuts 0 changed cuts 0
+direct[2] 16
+layer 2  rows 27  exterior 9  CPU time 5s
+choices 3 changed 4 nonsingleton 0 ordinary cuts 218 changed cuts 6
+direct[3] 707
+cross 3 226 172 172 mixed 172 within 0
+layer 3  rows 286  exterior 463  CPU time 5s
+choices 4 changed 86 nonsingleton 24 ordinary cuts 7932 changed cuts 118
+direct[4] 12759
+cross 4 5904 5169 10385 mixed 9621 within 764
+layer 4  rows 3094  exterior 7963  CPU time 6s
+choices 5 changed 1108 nonsingleton 687 ordinary cuts 93803 changed cuts 1625
+direct[5] 113658
+cross 5 53258 35319 107739 mixed 86846 within 20893
+layer 5  rows 19735  exterior 70099  CPU time 6s
+choices 6 changed 7060 nonsingleton 5683 ordinary cuts 554182 changed cuts 9356
+direct[6] 556612
+cross 6 175260 123432 488485 mixed 367899 within 120586
+layer 6  rows 84830  exterior 356836  CPU time 10s
+choices 7 changed 28934 nonsingleton 26693 ordinary cuts 1886255 changed cuts 34012
+direct[7] 1655872
+cross 7 335909 228336 1034657 mixed 675025 within 359632
+layer 7  rows 247852  exterior 1159999  CPU time 24s
+choices 8 changed 85727 nonsingleton 81708 ordinary cuts 4082186 changed cuts 99888
+direct[8] 3231846
+cross 8 359665 253976 1347515 mixed 786267 within 561248
+layer 8  rows 510008  exterior 2562529  CPU time 56s
+choices 9 changed 167266 nonsingleton 159511 ordinary cuts 5960239 changed cuts 200192
+direct[9] 4322879
+cross 9 416690 298954 1807744 mixed 869348 within 938396
+layer 9  rows 742380  exterior 3974647  CPU time 111s
+choices 10 changed 202160 nonsingleton 191859 ordinary cuts 5957636 changed cuts 250872
+direct[10] 3950496
+cross 10 311030 235848 1633371 mixed 686928 within 946443
+layer 10  rows 760737  exterior 4320010  CPU time 181s
+choices 11 changed 149812 nonsingleton 139314 ordinary cuts 3976412 changed cuts 207049
+direct[11] 2382553
+cross 11 241130 183880 1444710 mixed 551617 within 893093
+layer 11  rows 532378  exterior 3212212  CPU time 231s
+choices 12 changed 70901 nonsingleton 61657 ordinary cuts 1634791 changed cuts 128358
+direct[12] 397276
+cross 12 193601 159535 1712546 mixed 454100 within 1258446
+layer 12  rows 241377  exterior 1570045  CPU time 257s
+choices 13 changed 22477 nonsingleton 16264 ordinary cuts 344132 changed cuts 64500
+direct[13] 47862
+cross 13 115493 105638 1574899 mixed 301727 within 1273172
+layer 13  rows 63929  exterior 474320  CPU time 268s
+choices 14 changed 3012 nonsingleton 1540 ordinary cuts 25710 changed cuts 13580
+cross 14 33770 33665 618396 mixed 117452 within 500944
+layer 14  rows 7811  exterior 72823  CPU time 270s
+deletions 30417875 arrows 83557626 exterior 17781955 changed 738547 cuts 25533052
+raw charge 86018574874 two singleton hits 84873616546 saving 48972076747
+r 1 groups 52 relaxations 28
+r 2 groups 17532449 relaxations 25533052
+r 3 groups 217423 relaxations 379346
+r 4 groups 32031 relaxations 103356
+cross lookup matches 2241936 selected 1663924
+cross actions 1128174 124376 411374
+mixed pairs 4907002 unavailable pairs 6873617 distinct weight entries 104832
+direct arrows 16672536
+row mass 8222789244463782 exterior mass 9179952007158517
+positive row mass 6344218877669317 positive boundary mass 15788558205963208
+tested exterior mass 7931743400406920 tested vacancy mass 70012472975634091
+rate 4987/12500 mass 901117675254224 charge 37046498127 upper -50217619338542454115
+Strictly negative upper sum verified
+Peak checker RSS in KiB 506772
+
+real	7m14.729s
+user	4m41.201s
+sys	0m4.211s
