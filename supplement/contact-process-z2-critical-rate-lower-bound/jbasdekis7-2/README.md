@@ -4,6 +4,10 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## A reproducible larger lower bound on the square lattice
+
+The [large certificate and its replay instructions](large/README.md) give **$c\ge0.39930092684597$**. The compressed witness contains the multipliers and choices for 9,621,809 nonempty shapes. Run `bash large/replay.sh` to recompute the dual sign and the endpoint obtained from the occupation integral. A fresh local run took 12 minutes 30 seconds including compilation and tests. This is a larger calculation outside the time and language limits of the formal three-file submission.
+
 ## A quantitative bound near the transition
 
 The [unique-cut proof](quantitative.md) gives a further estimate that uses no numerical input. With $h=1-\lambda/c$ tending to zero from above, it gives

@@ -1,0 +1,32 @@
+Rate 3993/10000 maximum size 15 span 11 cutoff 88 scale 65536 flags 14
+Independent coefficient table SHA-256 e2bde442ac8c86eba69eeffc360ecbd9451d71adb3004362c28bce6b7ea36227
+generated 9621809 nonempty shapes
+Signed numerators SHA-256 0edbf4cb0f03dd2cd464855c1eabe7d711b4a9109365055624c5462d3e101747
+layer 1 rows 1 exterior 0 CPU time 22s
+layer 2 rows 29 exterior 9 CPU time 22s
+layer 3 rows 350 exterior 540 CPU time 22s
+layer 4 rows 4256 exterior 10730 CPU time 22s
+layer 5 rows 30408 exterior 105774 CPU time 23s
+layer 6 rows 145710 exterior 604120 CPU time 29s
+layer 7 rows 479488 exterior 2223687 CPU time 53s
+layer 8 rows 1122270 exterior 5580399 CPU time 106s
+layer 9 rows 1886612 exterior 9919060 CPU time 213s
+layer 10 rows 2286389 exterior 12710796 CPU time 371s
+layer 11 rows 1969836 exterior 11679755 CPU time 527s
+layer 12 rows 1165464 exterior 7412625 CPU time 627s
+layer 13 rows 437480 exterior 3002800 CPU time 670s
+layer 14 rows 87792 exterior 669377 CPU time 683s
+layer 15 rows 5724 exterior 59682 CPU time 684s
+deletions 95878359 arrows 262956428 exterior 53979354
+mono 26 pair 53594204 triple 385124 zero columns omitted 0
+pair mode 0 0 mode 1 0 mode 2 0 mode 3 8042784
+relaxations 25476595 direct arrows 5318357 indirect arrows 12178648 twice 0
+row mass 19921678343756483 exterior mass 21724840476389986
+rate 3993/10000 mass 2089326931376733 charge 430731828 two singleton hits 421014952 upper -8474807981853286901
+charge x8 3445854624 upper x8 -67798463854826295208
+Strictly negative upper sum verified
+Peak checker RSS in KiB 855212
+
+real	12m44.484s
+user	11m35.891s
+sys	0m14.983s
