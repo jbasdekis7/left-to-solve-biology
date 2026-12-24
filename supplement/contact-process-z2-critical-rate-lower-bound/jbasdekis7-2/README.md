@@ -4,6 +4,10 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## Survival without repeated returns
+
+For a symmetric contact process on a graph with a nonunimodular finite-orbit action, the [tilted susceptibility proof](networks/TILT.md) gives a strict separation $c<c_{\rm loc}$ between global survival and repeated returns to the starting site. Weighting the connection probabilities by any strictly intermediate power of the modular function makes their integral finite even slightly above $c$. The proof uses the upward reach of the process, controls collisions between attempts and then splits paths at the highest level visited. It adapts ideas from Hutchcroft's work on independent percolation.
+
 ## One coordinate is enough on a wider class of graphs
 
 The [height proof](networks/HEIGHT.md) extends the four finite survival tests to finite-orbit networks with a real height shifted by their symmetries. A transverse section can be infinite. If a bounded moving band supports survival, repeated trials within it supply the needed seeds. Otherwise the balancing proof works in the single height coordinate. This covers nonunimodular actions and groups such as the lamplighter group, with the finite data and rate assumptions specified in the proof.
@@ -11,6 +15,10 @@ The [height proof](networks/HEIGHT.md) extends the four finite survival tests to
 ## Periodic networks with directed edges
 
 A [moving-box construction](networks/PERIODIC.md) gives converging two-sided tests for any strongly connected finite-range periodic network on $\mathbb Z^d$ with a finite cell, rational positive recovery rates and rational nonnegative arrow weights. It includes asymmetric arrows and different types of sites. The proof balances opposite sides by changing the velocity of the box. It gives a procedure for certifying any requested precision in the global threshold, along with a computable time after which critical survival falls below any prescribed tolerance. No estimate of running time is claimed.
+
+## Changes near the critical point
+
+Under a linear lower bound on the critical function and volume expansion, [the field estimate](networks/FIELD.md) gives two-sided bounds on susceptibility below $c$, on survival above $c$, and on the chance of seeing a mark on an occupied site. With $r=\lambda/c-1$ and mark intensity $a$, that chance is within constant factors of $r+\sqrt{r^2+a}$, uniformly for $|r|\le1/8$ and $0<a\le1$.
 
 ## A test using connection probabilities
 
