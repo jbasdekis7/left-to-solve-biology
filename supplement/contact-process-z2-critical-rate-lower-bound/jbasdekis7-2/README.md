@@ -4,6 +4,22 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## Survival on acylindrically hyperbolic groups
+
+[The global and local thresholds are separated](networks/ACYLINDRICAL.md)
+on every finitely generated acylindrically hyperbolic group with a finite
+positive system of arrow rates generating the group as a semigroup.
+The connection matrix decays exponentially in operator norm through
+the survival threshold. The argument uses long marked segments in
+a hyperbolic space and allows nonproper actions. It builds on
+Choi and Seo's work on Bernoulli percolation.
+
+At all positive rates the exponential population growth rate has
+continuous first derivatives with strict signs.
+[The intersection argument](networks/ACYL-PALM.md) establishes the
+two formulas for these derivatives, even when both sampled configurations
+are infinite.
+
 ## A smooth threshold from two population means
 
 Under the one-time norm test at zero growth, [the critical surface](networks/SMOOTH.md) has derivatives of every order with a Gevrey-two bound. Equating expected population sizes at times $n$ and $2n$ gives local roots converging exponentially fast in every fixed derivative. The first root of a finite polynomial of degree $O(n^3)$ in the trial rate works as well. The number of states can still be large and the exponential constants here depend on the parameter patch.
