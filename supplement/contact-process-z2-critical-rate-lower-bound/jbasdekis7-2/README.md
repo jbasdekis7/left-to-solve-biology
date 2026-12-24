@@ -4,6 +4,12 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## Critical values on other networks
+
+The [harmonic function and finite tests](networks/GROWTH.md) apply to infinite connected graphs of bounded degree with finitely many vertex types under symmetries. A normalized time integral gives a critical harmonic function. Requiring its values on balls to grow rules out every other rate. Quantitative lower bounds on this growth give nested rational linear programs that converge from both sides.
+
+The paper gives two sources of these bounds. For the square lattice one can use decay of the probability of reaching a distant boundary. On unimodular graphs with a uniform volume expansion bound, transport of the expected number of occupied sites gives the growth directly. This yields critical extinction and finite rational tests with a prescribed relative error, for instance on products of a regular tree and an integer lattice. The threshold is for global survival.
+
 ## An exact expansion with a prescribed error
 
 The [boundary calculation](EXACT.md) specifies finite algebraic numbers $a_n$ independently of the unknown threshold. For every $n\ge1$ it gives
