@@ -4,6 +4,10 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## The exponential tail rate near zero growth
+
+On directed networks satisfying the connection norm assumption, the [quadratic tail calculation](QUADRATIC.md) gives the exponential moment boundary of finite total occupied time, update count, or any fixed nonnegative combination of the two. As growth $r_p$ approaches zero the boundary is $r_p^2/(2v_p M_p)+O(|r_p|^{2+\zeta})$ with $\zeta>0$, using the normalized variance and reward coefficients defined there. At zero growth the probability of exceeding $n$ has order $n^{-1/2}$ with an explicit leading coefficient. The proof uses a time average in the exponent and a bounded oscillating test to certify divergence.
+
 ## Directed finite intervals and quotients onto free groups
 
 [Directed expansion and duality](networks/DIRECTED.md) give the same survival threshold for the forward and reversed processes under a unimodular group with finitely many vertex orbits. A supplied expansion bound yields a finite calculation with relative enclosure width $2^{-n}$. We also obtain analyticity away from the threshold on the expanding graphs.
