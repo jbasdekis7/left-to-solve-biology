@@ -150,6 +150,16 @@ $$
 $$
 On any admissible diagram the mass of crossings with at least a fraction $d$ of unique times is at most $C / ((\log T)d^{1/\rho})$. The proof uses two facts about the negative terms in the mixed estimate. The pairs of times that can produce them have restricted geometry. Randomly retaining half the sites at one end can turn a two-site interception into a unique cut on a shorter interval, where the same estimate applies by induction.
 
+## A sharper estimate using both ends of the time interval
+
+For $k\ge2$ and $\rho=(5-\sqrt{17})/2\approx0.438447$, the [two exterior density tests](density.md) give
+$$
+ \lim_{h\downarrow0}
+ \frac{h\chi_\lambda}{(\log(1/h))^\rho\mathcal L_k(1/h)^{1-\rho/2}}
+ =\infty .
+$$
+Here $\mathcal L_k(x)$ is the product of iterated natural logarithms from the second through the $k$th. The proof selects pairs in the middle half of the unique times. It requires evidence of such times in distant parts of the diagram as well as in neighboring intervals. This allows an induction on density within the induction on length. An entropy estimate bounds the loss at uneven divisions.
+
 ## A local calculation at 0.39896
 
 The [updated lower proof](local960/README.md) gives $c\ge 4987/12500$ on the square lattice. The [standalone calculation](local960/run.py) and a [separate integer replay](local960/replay.log) gave $U=-50217619338542454115$. This local trial used a file-backed working array. We have not certified its resource use in the official sandbox. It is separate from both the formal candidate and the quick checks below.
