@@ -50,6 +50,10 @@ The [harmonic function and finite tests](networks/GROWTH.md) apply to infinite c
 
 The paper gives two sources of these bounds. For the square lattice one can use decay of the probability of reaching a distant boundary. On unimodular graphs with a uniform volume expansion bound, transport of the expected number of occupied sites gives the growth directly. This yields critical extinction and finite rational tests with a prescribed relative error, for instance on products of a regular tree and an integer lattice. The threshold is for global survival.
 
+## Steering toward a target in expectation
+
+The [expected displacement proof](DRIFT.md) reduces the constant in the three square-lattice expansions to $M=31\cdot2^{45}$. It only requires an average drift toward the next waypoint. The [rational checks](drift.py) verify, in particular, that the total failure bound before truncating in time is below $1/200$. Even this sharper exponent is far too small to yield useful decimal places by direct truncation.
+
 ## Algebraic approximations of degree at most $n$
 
 Count $n$ updates whose sources are occupied, including unsuccessful arrows into already occupied sites. The [update construction](ATTEMPTS.md) gives nondecreasing algebraic numbers $d_n$ of degree at most $n$ with limit $c$ and an explicit error estimate. Pair overlaps and a spanning-tree calculation strengthen the finite tests. At $n=8$ the [integer example](attempts.log) gives $0.348571413067<d_8\le0.348571413068$. Section 4 gives upper approximations using the same update process. The numerical interval for $d_8$ encloses that term alone.
