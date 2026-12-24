@@ -4,6 +4,18 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## A square-root logarithm in dimension two
+
+Let $h=1-\lambda/c$ and let $\mathcal L_k(x)$ be the product of iterated natural logarithms from the second through the $k$th. For every fixed $k\ge2$, the [proof using families of paths](CLASSES.md) gives
+$$
+ \lim_{h\downarrow0}
+ \frac{h\chi_\lambda}
+ {(\log(1/h))^{1/2}\mathcal L_k(1/h)^{3/4}}=\infty.
+$$
+It also gives the derivative estimate stated at the end of that proof. The earlier [thinning argument](interior.md) kept or discarded sites independently. The new proof groups sites whose continuations all meet at a common site before a prescribed time. Deleting one group can leave many times where all remaining paths pass through a single site. The probability of success is bounded below uniformly in the number of sites at the split.
+
+These are analytic proofs for review. The powers are successive lower estimates on growth. Determining whether the power of $1/h$ itself exceeds one in dimension two remains a separate question.
+
 ## A reproducible larger lower bound on the square lattice
 
 The [large certificate and its replay instructions](large/README.md) give **$c\ge0.39930092684597$**. The compressed witness contains the multipliers and choices for 9,621,809 nonempty shapes. Run `bash large/replay.sh` to recompute the dual sign and the endpoint obtained from the occupation integral. A fresh local run took 12 minutes 30 seconds including compilation and tests. This is a larger calculation outside the time and language limits of the formal three-file submission.
