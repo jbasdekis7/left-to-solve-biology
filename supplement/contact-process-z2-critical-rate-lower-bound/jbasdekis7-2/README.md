@@ -4,6 +4,18 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## A quantitative bound near the transition
+
+The [unique-cut proof](quantitative.md) gives a further estimate that uses no numerical input. With $h=1-\lambda/c$ tending to zero from above, it gives
+$$
+ \chi_\lambda\ge C_2 h^{-1}(\log(1/h))^{1/8}
+ \quad\text{on }\mathbb Z^2,
+ \qquad
+ \chi_\lambda\ge C_1 h^{-9/8}
+ \quad\text{on }\mathbb Z.
+$$
+Here $C_1,C_2>0$ are constants independent of $h$. In particular $h\chi_\lambda$ diverges. The [explicit bound below](meeting/critical.md) continues to apply throughout its specified interval. This new argument uses the same two-rate identity, then pairs of unique cuts in a common graphical construction. It is an analytic argument for review. The local programs below concern the preceding finite-window calculations only.
+
 ## Results
 
 1. [Counting unique intersections](meeting/README.md) of an evolving set and an independent stationary set gives an exact comparison between two rates. The chance of no other intersection when two distinguished occupied sites are identified is $\mu/((\mu-\lambda)\chi_\lambda)$. The first law comes from the population integral at $\lambda$ and the second from a nontrivial symmetric stationary law at $\mu>\lambda$.
