@@ -84,6 +84,20 @@ The population estimate holds at each sufficiently large time. The susceptibilit
 
 These are research proofs for review. The one-dimensional arguments are independent of the numerical claim in [square-lattice candidate 20482](https://github.com/jbasdekis7/left-to-solve-biology/commit/8500e7ad786ee7b2de96b6aa077579cfcef89479).
 
+## Predicting the location of a crossing
+
+The [prediction estimate](prediction.md) allows one to use the lower history to predict a label assigned using the upper history. The two histories are independent before conditioning on a crossing. A label can, for example, specify the location of a path at a later time, rounded to a spatial block. Applying the estimate to ordinary block locations on the square lattice gives, for each fixed $k\ge2$,
+$$
+ \lim_{h\downarrow0}
+ \frac{h\chi_\lambda}{(\log(1/h))^{1/8}\mathcal L_k(1/h)^{7/8}}=\infty,\qquad
+ \mathcal L_k(t)=\prod_{j=2}^{k}\log_j(t).
+$$
+This increases the power of the iterated logarithm product from $5/8$ to $7/8$. The argument does not yet establish an exponent strictly above one for square-lattice susceptibility.
+
+## Lengths, moments and the external field on the line
+
+In one spatial dimension, [a moment estimate](MOMENTS-1D.md) gives $\chi_\lambda+\lambda\chi'_\lambda\lesssim\chi_\lambda^{7/4-\kappa}$ for some $\kappa>0$. The [spatial and temporal correlation lengths](SCALING-1D.md) defined by inverse exponential decay rates satisfy $\xi_\perp\gtrsim h^{-4/7-\kappa_1}$ and $\xi_\parallel\gtrsim h^{-1-\kappa_2}$ for some $\kappa_1,\kappa_2>0$. The [cluster volume argument](FIELD-1D.md) gives bounds for all positive integer moments below the transition. At criticality, with spontaneous occupation rate $f$ per site, it also gives a stationary density at least $a f^{1/3-\kappa_3}$ at small $f$ for some $a,\kappa_3>0$. These statements refer to the nearest-neighbor process on the line.
+
 ## A local calculation at 0.39896
 
 The [updated lower proof](local960/README.md) gives $c\ge 4987/12500$ on the square lattice. The [standalone calculation](local960/run.py) and a [separate integer replay](local960/replay.log) gave $U=-50217619338542454115$. This local trial used a file-backed working array. We have not certified its resource use in the official sandbox. It is separate from both the formal candidate and the quick checks below.
