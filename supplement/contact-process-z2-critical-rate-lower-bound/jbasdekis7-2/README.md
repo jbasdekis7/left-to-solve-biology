@@ -32,6 +32,14 @@ Here $a_n$ is the unique positive rate at which the chance of reaching the bound
 
 The [arithmetic script](exact_radius.py) checks the constants and the small-radius linear systems. Run `python3 -IS exact_radius.py` and compare the [output](exact_radius.log).
 
+## Survival at 51/100
+
+The [two corrections in opposite directions](upper/both/both51_packet.md) give **$c\le51/100=0.51$** and a lower bound for survival from a singleton at this rate of
+$$
+ \frac{26388237133807085534984316007713}{10^{32}}>0.26388 .
+$$
+The two sums of correction terms vanish separately by cancellation along the rows. The [integer script](upper/both/both51_compact.py) checks 47,287,440 pairings covering all $16^7$ contexts, including six pairings requiring full precision after the packed check. Run `python3 -IS upper/both/both51_compact.py`. The [source archive](upper/both/both51_source.zip) includes the table construction, two independent implementations and eleven invalid controls.
+
 ## Survival at 64/125
 
 With unit recovery and rate per occupied neighbor, **$c\le64/125=0.512$**. At this rate the [three-row correction to the four-color argument](upper/scalar/scalar512_packet.md) gives the following lower bound on survival from a single site,
