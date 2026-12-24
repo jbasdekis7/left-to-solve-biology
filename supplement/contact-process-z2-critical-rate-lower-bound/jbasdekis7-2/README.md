@@ -4,6 +4,16 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## Arbitrary fibers over an acylindrically hyperbolic quotient
+
+[The operator estimate survives arbitrary fibers](networks/ACYL-QUOTIENT.md)
+when a unimodular symmetry group with finitely many vertex orbits
+maps onto a finitely generated acylindrically hyperbolic group and
+the kernel contains all vertex stabilizers. The network may be directed,
+provided it is strongly connected. The proof uses a time average of
+the second moment in each fiber to control the contribution from
+directions with no long marked segment.
+
 ## Survival on acylindrically hyperbolic groups
 
 [The global and local thresholds are separated](networks/ACYLINDRICAL.md)
