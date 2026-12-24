@@ -24,6 +24,14 @@ Under a linear lower bound on the critical function and volume expansion, [the f
 
 A [second-moment inequality](networks/OPERATOR.md) converts decay of the norm of the connection matrix into a pointwise comparison between the critical function and population size. Together with expansion it gives upper and lower bounds of order $1/t$ for critical survival until time $t$. The worked example is $T_9\square\mathbb Z$, a regular tree times an infinite line. There one obtains $h(A)\ge25|A|/4608$ from a correction counting adjacent occupied pairs.
 
+## Eight products of a regular tree and a complete graph
+
+The [product calculations](networks/product/README.md) give two-sided intervals for eight networks with cycles. For example
+$$
+ \frac{273431}{786432}<\lambda_c(T_3\square K_2)<\frac{46249}{100000}.
+$$
+On the lower side a potential depending on adjacent fibers has strictly negative drift. On the upper side the calculation checks the number of distinct new branches reached by a finite internal process. A separate test at a fixed time is complete on products of a regular tree and a transitive unimodular graph of subexponential volume growth.
+
 ## A quantitative calculation on trees with finite fibers
 
 For the Cartesian product of a regular tree of degree $d\ge3$ and any finite connected transitive graph, [a stopped variance estimate](networks/TREE.md) gives explicit positive constants $a,C$ such that the probability of remaining alive at criticality until time $t\ge1$ lies between $a/t$ and $C/t$. The proof assigns disjoint regions in the tree to starting points and bounds the variance contributed by recoveries. For each fixed product the radius needed for an exit calculation with relative error of order $\epsilon$ is at most a constant times $1/\epsilon$. The finite state space can still be enormous.

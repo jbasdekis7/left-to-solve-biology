@@ -1,0 +1,8 @@
+T3 K2 depth 3 16384 states, 219 updates, mean at least 100000019888/100000000000
+T3 K3 depth 2 512 states, 114 updates, mean at least 100000214200/100000000000
+T3 K4 depth 2 4096 states, 227 updates, mean at least 100000000952/100000000000
+T4 K2 depth 2 256 states, 77 updates, mean at least 100000087497/100000000000
+T4 K3 depth 2 4096 states, 108 updates, mean at least 100000136403/100000000000
+T5 K2 depth 2 1024 states, 63 updates, mean at least 100000852064/100000000000
+T6 K2 depth 2 4096 states, 57 updates, mean at least 100000126400/100000000000
+T9 K2 depth 2 262144 states, 49 updates, mean at least 100001598592/100000000000
