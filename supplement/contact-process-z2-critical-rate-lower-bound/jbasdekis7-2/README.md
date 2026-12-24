@@ -4,6 +4,14 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## Survival at 64/125
+
+With unit recovery and rate per occupied neighbor, **$c\le64/125=0.512$**. At this rate the [three-row correction to the four-color argument](upper/scalar/scalar512_packet.md) gives the following lower bound on survival from a single site,
+$$
+ \frac{2089360775708577334334208777373161}{7812500000000000000000000000000000}>0.2674 .
+$$
+The correction adds a difference between successive terms whose total is zero. It allows the local inequalities to depend on the colors of an additional row. The [standalone integer check](upper/scalar/scalar512_compact.py) handles 47,287,440 pairings representing all $16^7$ row contexts. Run `python3 -IS upper/scalar/scalar512_compact.py`. The [source archive](upper/scalar/scalar512_source.zip) includes two more checks, nine negative controls and the witness construction. The earlier four-color bound below uses a different certificate.
+
 ## A branching factor and an exact collision correction
 
 In dimension $d$, let $M(t)$ be the expected population from one seed and let $q=2d\lambda$. In the [walk representation](kinetic/KINETIC.md) an auxiliary set $W$ evolves alongside a walk $X$ until their first collision at time $\tau$. Then
