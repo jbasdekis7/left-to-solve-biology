@@ -4,6 +4,14 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## A 13-site comparison
+
+For $2/5\le\lambda<\mu\le1601/4000$, if $\chi_\lambda$ is finite and the process survives at $\mu$, the [diamond calculation](meeting/DIAMOND.md) gives
+$$
+ \frac{\mu}{\mu-\lambda}\le 0.4556171\,\chi_\lambda-0.6288871348 .
+$$
+Two integer or rational checks agree, including 10,141,696 labeled endpoint inequalities. The implication can be used with any certified upper bound on susceptibility in this rate interval.
+
 ## A square-root logarithm in dimension two
 
 Let $h=1-\lambda/c$ and let $\mathcal L_k(x)$ be the product of iterated natural logarithms from the second through the $k$th. For every fixed $k\ge2$, the [proof using families of paths](CLASSES.md) gives
