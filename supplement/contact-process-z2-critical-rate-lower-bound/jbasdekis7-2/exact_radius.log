@@ -1,0 +1,6 @@
+M = 80 * 2^307047694339, 2*C0 = 1153916800124495856016000
+lambda=0, pi(1)=0, pi(2)=0.00000000000000, pi(2) denominator bits=1
+lambda=2/5, pi(1)=8/13, pi(2)=0.40743892126206, pi(2) denominator bits=442
+lambda=1/2, pi(1)=2/3, pi(2)=0.50077350113192, pi(2) denominator bits=338
+lambda=1, pi(1)=4/5, pi(2)=0.73824673146890, pi(2) denominator bits=363
+All 511 nonempty states for R=2 checked exactly at each rate.

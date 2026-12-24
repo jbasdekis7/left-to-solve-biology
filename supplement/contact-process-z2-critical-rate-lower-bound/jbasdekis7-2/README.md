@@ -4,6 +4,16 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## An exact expansion with a prescribed error
+
+The [boundary calculation](EXACT.md) specifies finite algebraic numbers $a_n$ independently of the unknown threshold. For every $n\ge1$ it gives
+$$
+ (1-2^{-n})a_n\le c<a_n .
+$$
+Here $a_n$ is the unique positive rate at which the chance of reaching the boundary of a prescribed square is $2^{-n}$. A linear system over integer polynomials determines that probability. Section 4 converts the result to an absolutely convergent series with dyadic terms and a computable tail bound. The prescribed squares are extremely large. This gives an exact representation of $c$ with a proof of convergence, while the numerical certificates below give far better values for practical computation.
+
+The [arithmetic script](exact_radius.py) checks the constants and the small-radius linear systems. Run `python3 -IS exact_radius.py` and compare the [output](exact_radius.log).
+
 ## Survival at 64/125
 
 With unit recovery and rate per occupied neighbor, **$c\le64/125=0.512$**. At this rate the [three-row correction to the four-color argument](upper/scalar/scalar512_packet.md) gives the following lower bound on survival from a single site,
