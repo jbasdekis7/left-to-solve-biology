@@ -94,6 +94,10 @@ $$
 $$
 The proof gives an explicit error using a decision tree on time slices and the spatial contraction below. It also gives a direct subcritical survival estimate. The [integer calculation](kinetic_first.py) for the first radius verifies 52 polynomial coefficients and all 256 states for each of three choices of the walk rule. For instance, leaving the old site occupied at every jump gives $0.359026597301<b_1<0.359026597302$. The upper endpoint in this calculation bounds the first term alone. Run `python3 -IS kinetic_first.py` and compare [the log](kinetic_first.log).
 
+## A return process at criticality
+
+The [change of measure](kinetic/RETURN.md) turns the weighted excursions below into ordinary regeneration cycles. At the threshold the mean return time is infinite. Above the threshold the stationary probability of an empty auxiliary set equals the survival probability. A separate discrete-time proof gives nonnegative renewal coefficients for the survival sequence of any translation-invariant additive process driven by independent copies of a random map on a countable group.
+
 ## A branching factor and an exact collision correction
 
 In dimension $d$, let $M(t)$ be the expected population from one seed and let $q=2d\lambda$. In the [walk representation](kinetic/KINETIC.md) an auxiliary set $W$ evolves alongside a walk $X$ until their first collision at time $\tau$. Then
