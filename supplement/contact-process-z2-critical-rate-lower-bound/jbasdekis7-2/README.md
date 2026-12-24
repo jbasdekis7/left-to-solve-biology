@@ -27,6 +27,17 @@ for positive constants and large $t$. This is an average over time and makes no 
 
 In two dimensions, [keeping track of crossing mass](crossing.md) improves the lower bound on $\chi_\lambda$ by another factor of $(\log\log(1/h))^{5/8}$. A [two-subcritical-rate identity](differential.md) also gives upper bounds on the derivative of susceptibility and on the first time moment of expected population.
 
+The [variance and spatial block argument](blocks.md) strengthens both growth estimates. For $d=1,2$ put $R_1(t)=\log t$ and $R_2(t)=\log\log t$. Then
+$$
+ \lim_{t\to\infty}
+ \frac{\int_0^t\mathbb E_c^{\{0\}}|\xi_s|\,ds}{tR_d(t)}=\infty,
+ \qquad
+ \lim_{h\downarrow0}\frac{h\chi_\lambda}
+ {(\log(1/h))^{1/8}(\log\log(1/h))^{5/8}}=\infty
+ \quad(d=2\text{ in the second limit}).
+$$
+The proof of these limits uses critical extinction. It needs no estimate of the speed of critical extinction.
+
 ## A local calculation at 0.39896
 
 The [updated lower proof](local960/README.md) gives $c\ge 4987/12500$ on the square lattice. The [standalone calculation](local960/run.py) and a [separate integer replay](local960/replay.log) gave $U=-50217619338542454115$. This local trial used a file-backed working array. We have not certified its resource use in the official sandbox. It is separate from both the formal candidate and the quick checks below.
