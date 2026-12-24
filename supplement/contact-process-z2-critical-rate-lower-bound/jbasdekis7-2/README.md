@@ -114,6 +114,17 @@ Here $a_n$ is the unique positive rate at which the chance of reaching the bound
 
 The [arithmetic script](exact_radius.py) checks the constants and the small-radius linear systems. Run `python3 -IS exact_radius.py` and compare the [output](exact_radius.log).
 
+## Survival below 101/200
+
+In the [four-color comparison](upper/rich/rich505_packet.md), the two telescoping corrections now each distinguish triples involving opposite colors. Keeping all 51 adjacent labels in both corrections yields
+$$
+ c\le
+ \frac{27082802293063583657626199629121592817886595108986337040449344260289519}
+ {53629342497206323571766782897155085515946717951885073041195866941064456}
+ <0.50499970784603.
+$$
+Run `python3 -IS upper/rich/endpoint.py` for this rational rate and `python3 -IS upper/rich/rich505_compact.py` for $101/200$. In both cases the integer tests give survival probability greater than $0.25575341$ from a singleton. The [source archive](upper/rich/rich505_source.zip) includes separate dense and sparse implementations and the [interval calculation](upper/rich/rich505-interval.log) at 82,908,808 pairings over 603 central cases.
+
 ## Survival below 203/400
 
 The [refined four-color proof](upper/shape/shape507_packet.md) distinguishes opposite and adjacent pairs. It gives survival probability at least
