@@ -171,6 +171,16 @@ The same proof gives analyticity below criticality for the growth rate with dire
 
 Suppose a transitive graph has the [two-coordinate projection and symmetries](PROJECTION.md) specified in the proof. The fibers can be infinite. Agreement of unlabelled rooted balls through radius $n$ controls the relative error of the two thresholds by $O_D((\log n)^{-1/M})$, with $M=31\cdot 2^{45}$. This applies to the standard discrete Heisenberg graph and to products of the square lattice with any bounded-degree transitive graph. For $\mathbb Z^d$ times a finite transitive graph of order $b$, $d\ge2$, the error improves to $O_{D,d,b}((\log n)n^{-1/((d+1)(M+1))})$ using an ordinary degree-$n$ update polynomial.
 
+## Moving the target reduces the required radius
+
+[The moving waypoint proof](WAYPOINT.md) and [the rational checks](waypoint.py)
+reduce the denominator in the square-lattice spatial bound from
+$348300000$ to $21283500$. This gives the same improvement in the
+rigorous error estimates for the exact expansion and for the two-coordinate
+projection method. The count uses 20,643 admissible sequences of five
+transitions in a matching along a contour. The required radii are still
+too large for practical computation.
+
 ## A smaller exponent in the exact square-lattice expansion
 
 The [two displacement rules and contour matching](MATCHING.md) give
