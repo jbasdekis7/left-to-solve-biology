@@ -12,6 +12,10 @@ The [height proof](networks/HEIGHT.md) extends the four finite survival tests to
 
 A [moving-box construction](networks/PERIODIC.md) gives converging two-sided tests for any strongly connected finite-range periodic network on $\mathbb Z^d$ with a finite cell, rational positive recovery rates and rational nonnegative arrow weights. It includes asymmetric arrows and different types of sites. The proof balances opposite sides by changing the velocity of the box. It gives a procedure for certifying any requested precision in the global threshold, along with a computable time after which critical survival falls below any prescribed tolerance. No estimate of running time is claimed.
 
+## A test using connection probabilities
+
+A [second-moment inequality](networks/OPERATOR.md) converts decay of the norm of the connection matrix into a pointwise comparison between the critical function and population size. Together with expansion it gives upper and lower bounds of order $1/t$ for critical survival until time $t$. The worked example is $T_9\square\mathbb Z$, a regular tree times an infinite line. There one obtains $h(A)\ge25|A|/4608$ from a correction counting adjacent occupied pairs.
+
 ## A quantitative calculation on trees with finite fibers
 
 For the Cartesian product of a regular tree of degree $d\ge3$ and any finite connected transitive graph, [a stopped variance estimate](networks/TREE.md) gives explicit positive constants $a,C$ such that the probability of remaining alive at criticality until time $t\ge1$ lies between $a/t$ and $C/t$. The proof assigns disjoint regions in the tree to starting points and bounds the variance contributed by recoveries. For each fixed product the radius needed for an exit calculation with relative error of order $\epsilon$ is at most a constant times $1/\epsilon$. The finite state space can still be enormous.
