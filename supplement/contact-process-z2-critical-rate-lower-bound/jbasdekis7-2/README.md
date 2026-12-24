@@ -147,6 +147,10 @@ It also gives the derivative estimate stated at the end of that proof. The earli
 
 These are analytic proofs for review. The powers are successive lower estimates on growth. Determining whether the power of $1/h$ itself exceeds one in dimension two remains a separate question.
 
+## Applying the vacancy calculation after a site changes state
+
+The [additional comparison](large/history/MEMORY.md) uses the conditional number of vacant boundary incidences after one activation or one extra vacancy. The [extended checker and small examples](large/history/README.md) verify these coefficients in the same binary format. This method is available for future searches. The lower bounds below retain the version of the calculation used for each witness.
+
 ## A reproducible larger lower bound on the square lattice
 
 The [large certificate and its replay instructions](large/README.md) give **$c\ge0.39930092684597$**. The compressed witness contains the multipliers and choices for 9,621,809 nonempty shapes. Run `bash large/replay.sh` to recompute the dual sign and the endpoint obtained from the occupation integral. A fresh local run took 12 minutes 30 seconds including compilation and tests. This is a larger calculation outside the time and language limits of the formal three-file submission.
