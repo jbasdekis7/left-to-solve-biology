@@ -62,6 +62,12 @@ The [harmonic function and finite tests](networks/GROWTH.md) apply to infinite c
 
 The paper gives two sources of these bounds. For the square lattice one can use decay of the probability of reaching a distant boundary. On unimodular graphs with a uniform volume expansion bound, transport of the expected number of occupied sites gives the growth directly. This yields critical extinction and finite rational tests with a prescribed relative error, for instance on products of a regular tree and an integer lattice. The threshold is for global survival.
 
+## The first rate with a nonexponential return tail
+
+Start from one site and count updates on occupied sources, including blocked arrows. Let $f_n(\lambda)$ be the probability that the first positive return to a singleton occurs at update $n$. On any infinite connected transitive graph of bounded degree, the [radius of convergence](RENEWAL.md) of $\sum_n f_n(\lambda)z^n$ first reaches one at the critical rate. On the square lattice it stays one thereafter.
+
+The same proof gives analyticity below criticality for the growth rate with directional weights $e^{t\cdot x}$. At fixed $t\ne0$, two [degree-$n$ polynomial tests](RETURNS.md) enclose the rate where that growth vanishes, with an exponentially decreasing interval length. These directional rates approach the ordinary threshold as $t\to0$. The exponential estimate is uniform only away from zero. See [the exact computation](returns.py) and [30 small intervals](returns.log).
+
 ## When the critical rate is determined by a finite neighborhood
 
 Suppose a transitive graph has the [two-coordinate projection and symmetries](PROJECTION.md) specified in the proof. The fibers can be infinite. Agreement of unlabelled rooted balls through radius $n$ controls the relative error of the two thresholds by $O_D((\log n)^{-1/M})$, with $M=31\cdot 2^{45}$. This applies to the standard discrete Heisenberg graph and to products of the square lattice with any bounded-degree transitive graph. For $\mathbb Z^d$ times a finite transitive graph of order $b$, $d\ge2$, the error improves to $O_{D,d,b}((\log n)n^{-1/((d+1)(M+1))})$ using an ordinary degree-$n$ update polynomial.
