@@ -8,6 +8,16 @@ Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\ch
 
 The [large certificate and its replay instructions](large/README.md) give **$c\ge0.39930092684597$**. The compressed witness contains the multipliers and choices for 9,621,809 nonempty shapes. Run `bash large/replay.sh` to recompute the dual sign and the endpoint obtained from the occupation integral. A fresh local run took 12 minutes 30 seconds including compilation and tests. This is a larger calculation outside the time and language limits of the formal three-file submission.
 
+## Survival at 13/25
+
+The [four-color quotient](upper/four/four_packet.md) improves the upper bound to **$c\le13/25=0.52$**. From one site the probability of survival at this rate is at least
+$$
+ \frac{8627600754261082004691}{31250000000000000000000}>0.276.
+$$
+The proof keeps one representative of each color on each diagonal and uses the number of available arrows to distinguish pairs of adjacent rows. A convexity argument reduces the number of exterior tests. Run `python3 -IS upper/four/four_compact.py` for the [integer proof](upper/four/four_compact.py). The [source archive](upper/four/four_source.zip) includes two further implementations, seven negative controls and instructions for regenerating the certificate. The three verifiers agree over 44,291,088 pairings representing $16^7$ contexts.
+
+In a separate application of the [one-dimensional proof below](EDGE-1D.md), the [discrete-time argument](EDGE-OP.md) gives a critical width of at least $a n^{(1+\epsilon)/2}$ for planar oriented bond percolation.
+
 ## Survival at 21/40
 
 The [three-color quotient](upper/colors/colors_packet.md) gives **$c\le 21/40=0.525$**, improving the marked-pair bound below. A row is one diagonal of the square lattice. Keeping one representative of each of three colors gives a process on a cylinder whose transitions have explicit rates. The retained process stays inside the original one. From a singleton its survival probability at this rate is at least
