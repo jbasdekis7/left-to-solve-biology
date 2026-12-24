@@ -4,6 +4,15 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## A branching factor and an exact collision correction
+
+In dimension $d$, let $M(t)$ be the expected population from one seed and let $q=2d\lambda$. In the [walk representation](kinetic/KINETIC.md) an auxiliary set $W$ evolves alongside a walk $X$ until their first collision at time $\tau$. Then
+$$
+ M(t)=e^{(q-1)t}\Pr(\tau>t),\qquad
+ \Pr(|\xi_t|>k)=e^{(q-1)t}\Pr(|W_t|=k,\ \tau>t).
+$$
+The identities hold for a family of couplings. A weighted return law to the empty auxiliary set distinguishes all three regimes. At criticality its total mass is one and its mean is infinite. The [finite checks](kinetic/check_kinetic.py) exercise the generator and renewal formulas. This argument supplies a convergent finite-matrix test for subcriticality.
+
 ## A 13-site comparison
 
 For $2/5\le\lambda<\mu\le1601/4000$, if $\chi_\lambda$ is finite and the process survives at $\mu$, the [diamond calculation](meeting/DIAMOND.md) gives
