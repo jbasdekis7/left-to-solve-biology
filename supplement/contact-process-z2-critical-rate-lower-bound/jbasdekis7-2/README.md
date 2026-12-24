@@ -86,6 +86,20 @@ Here $a_n$ is the unique positive rate at which the chance of reaching the bound
 
 The [arithmetic script](exact_radius.py) checks the constants and the small-radius linear systems. Run `python3 -IS exact_radius.py` and compare the [output](exact_radius.log).
 
+## Survival below 203/400
+
+The [refined four-color proof](upper/shape/shape507_packet.md) distinguishes opposite and adjacent pairs. It gives survival probability at least
+$$
+ \frac{3227221512296853336766224517999}{12500000000000000000000000000000}>0.25817
+$$
+at $203/400$. The same proof and table give this bound at the exact rational rate
+$$
+ \frac{216351038881735312844335117785076950463750000000000000}
+      {426307639092730812274376673148170887020126460000078483}
+ <0.50749979367524 .
+$$
+Only the rate input changes. Run `python3 -IS upper/shape/shape507_compact.py` and `python3 -IS upper/shape/endpoint.py`. The [second check](upper/shape/endpoint.py) invokes the [full verifier](upper/shape/shape507_compact.py) again at the displayed rational, testing all 82,908,808 pairings over 603 transition cases. Three pairs need direct integer dot products at this endpoint. Compare [the output](upper/shape/endpoint.log). The [source archive](upper/shape/shape507_source.zip) contains the table, alternative checks, invalid controls and a calculation of the [feasible rate interval](upper/shape/shape507-interval.log). Neither endpoint check relies on the search for this interval.
+
 ## Survival at 51/100
 
 The [two corrections in opposite directions](upper/both/both51_packet.md) give **$c\le51/100=0.51$** and a lower bound for survival from a singleton at this rate of
