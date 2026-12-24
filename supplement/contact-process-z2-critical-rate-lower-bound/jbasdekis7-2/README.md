@@ -42,6 +42,12 @@ The [harmonic function and finite tests](networks/GROWTH.md) apply to infinite c
 
 The paper gives two sources of these bounds. For the square lattice one can use decay of the probability of reaching a distant boundary. On unimodular graphs with a uniform volume expansion bound, transport of the expected number of occupied sites gives the growth directly. This yields critical extinction and finite rational tests with a prescribed relative error, for instance on products of a regular tree and an integer lattice. The threshold is for global survival.
 
+## Algebraic approximations of degree at most $n$
+
+Count $n$ updates whose sources are occupied, including unsuccessful arrows into already occupied sites. The [update construction](ATTEMPTS.md) gives nondecreasing algebraic numbers $d_n$ of degree at most $n$ with limit $c$ and an explicit error estimate. Pair overlaps and a spanning-tree calculation strengthen the finite tests. At $n=8$ the [integer example](attempts.log) gives $0.348571413067<d_8\le0.348571413068$. Section 4 gives upper approximations using the same update process. The numerical interval for $d_8$ encloses that term alone.
+
+The [directional proof](ANGULAR.md) uses weights $z^{x_1}$ for $1<z\le2$. It identifies a separate threshold $a_{\log z}<c$ for the weighted moment. For fixed $z$ a sequence of polynomial roots gives error at most $C_z/(n+1)$. The much slower step is passing from $a_{\log z}$ to $c$ as $z$ decreases to one. The [polynomial examples](angular.log) are checked by `python3 -IS angular.py`. Run `python3 -IS attempts.py` for the monotone construction.
+
 ## Four arcs for spatial contraction
 
 In the [square-specific argument](QUARTERS.md), the contraction constant $M$ used in both threshold series can be reduced to $27\cdot 2^{75}<2^{80}$. The proof uses four arcs of the boundary, steers a seed from one arc to the next and counts failures along disjoint strips in a fixed direction. The [arithmetic script](quarters.py) checks the numerical margins. The new radius prescription remains impractical for direct computation.
