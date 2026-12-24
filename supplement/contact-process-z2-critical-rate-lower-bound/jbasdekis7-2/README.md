@@ -4,6 +4,16 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## Exponential accuracy from one finite neighborhood
+
+[An explicit locality estimate](networks/LOCALITY.md) bounds the difference
+of two global survival thresholds by $C e^{-\zeta R}$ whenever they share
+one rooted radius-$R$ ball with the same rates and directions. This requires
+common bounds on the rates, degree and number of orbits, and a uniform
+strict operator bound at the respective critical rates. The test uses
+$O(R)$ trial rates and two population means at each trial. State counts
+can be very large. The operator hypothesis excludes the square lattice.
+
 ## Arbitrary fibers over an acylindrically hyperbolic quotient
 
 [The operator estimate survives arbitrary fibers](networks/ACYL-QUOTIENT.md)
