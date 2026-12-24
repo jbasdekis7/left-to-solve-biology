@@ -4,6 +4,17 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## The same gap from the mean population alone
+
+[The population criterion](networks/CAPACITY.md) proves an equivalence
+at zero growth for strongly connected directed networks with nonamenable
+underlying graph and finitely many orbits under a unimodular action.
+The operator gap holds exactly when expected population is bounded above
+and below by positive constants times the number of starting sites,
+uniformly over times and finite starting sets. The proof gives a finite
+horizon implication and uses a dispersed choice of the site forced to be
+occupied. The lower bound for **all** starts matters.
+
 ## A square-summability criterion without a quotient
 
 [The Hilbert space proof](networks/HILBERT-GAP.md) characterizes
