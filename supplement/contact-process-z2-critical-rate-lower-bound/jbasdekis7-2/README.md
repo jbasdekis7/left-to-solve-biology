@@ -1,0 +1,59 @@
+# Unique intersections and susceptibility in the square-lattice contact process
+
+Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left-to-solve-biology/commit/352018633b33f707c38cec4254a51794c4520b95) by jbasdekis7, developed with Codex GPT-6 and subagents. This is a separate branch of the fork for mathematical verification. The [three files of the candidate](../../../evidence/contact-process-z2-critical-rate-lower-bound/jbasdekis7-2) and their interval $[7979/20000,5517/10000]$ are unchanged. The supplement does not indicate independent desk sign-off or acceptance.
+
+Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
+
+## Results
+
+1. [Counting unique intersections](meeting/README.md) of an evolving set and an independent stationary set gives an exact comparison between two rates. The chance of no other intersection when two distinguished occupied sites are identified is $\mu/((\mu-\lambda)\chi_\lambda)$. The first law comes from the population integral at $\lambda$ and the second from a nontrivial symmetric stationary law at $\mu>\lambda$.
+2. [Two local inequalities](meeting/critical.md) give
+   $$
+   \chi_\lambda\ge\frac{5000000}{2439651}
+   \left(\frac{c}{c-\lambda}+\frac{86847}{200000}\right)
+   \qquad (7979/20000\le\lambda<c).
+   $$
+   In particular the lower limit of $(1-\lambda/c)\chi_\lambda$ is greater than $2.04947$ as $\lambda$ approaches $c$ from below. The proof uses survival at $5517/10000$ from the candidate.
+3. [The two-neighborhood inequality](pair375/README.md) shows that an adjacent pair maximizes the joint occupation among all distinct pairs on $[7979/20000,2/5]$. It applies to the symmetric stationary law and to both occupation integrals specified there. We also give bounds for smaller rates.
+4. [A signed transfer certificate](upper/README.md) gives **$c\le5499/10000=0.5499$**. The improvement uses ordered pairs of diagonal counts. Individual matrices may have negative entries. Products of two consecutive matrices have to be nonnegative in both orientations. The integer verifier checks 2,839,125 distinct pairings, covering all 78,125 seven-letter contexts.
+
+Run `bash check.sh` in this folder with Python 3.10 or newer. The [output](check.log) includes the pointwise signs, tests on labeled states, the exact source costs and the arithmetic application below. No optimizer is needed. The local proofs can be checked without the large set enumeration. The numerical application to the published sign also needs the base certificate and its signed sums.
+
+## Finite susceptibility at the base rate
+
+The [candidate proof](../../../evidence/contact-process-z2-critical-rate-lower-bound/jbasdekis7-2/README.md) excludes positive singleton mass under finitely many exact symmetry and generator constraints on a fixed window at $\lambda=7979/20000$. Here is the short argument that it also proves $\chi_\lambda<\infty$. On the nonempty patterns normalize the singleton mass to one. All the constraints can use local functions vanishing on the empty pattern. The remaining nonnegative symmetric weights have total mass bounded by the size of the window. Their compact set has a strictly positive minimum for the maximum absolute generator residual, since otherwise normalization back to probabilities would give the excluded case.
+
+From full occupancy let $d(t)$ be the decreasing singleton density. Normalize the time integral on $[s,T]$ by $\int_s^T d(t)\,dt$, dropping the empty atom. Each generator integral before normalization is bounded in absolute value by a constant times $d(s)$ by the endpoint identity and a union bound on the support. Consequently $\int_s^\infty d(t)\,dt\le C d(s)$ for some finite $C$. Differentiating the tail integral and using monotonicity gives exponential decay of $d(t)$. Duality identifies it with the chance of survival until time $t$ from one seed. The expected number within distance $12t$ is at most $(2\lceil12t\rceil+1)^2 d(t)$. Outside this range it is at most $\sum_{j>12t}(4\lambda t)^j/j!$ by counting paths. This too decays exponentially. Hence $\chi_\lambda<\infty$. If $c=\lambda$, the left side of the [identity](meeting/README.md) would diverge as $\mu$ decreased to $c$, whereas the right side would be at most $\chi_\lambda$. Thus $c>\lambda$.
+
+## Application to the reference signed array
+
+Write $\nu$ for the singleton-source integral in the pair proof. For every bounded local function $F$ vanishing on the empty configuration, $\nu(LF)=-\sum_z F(\{z\})$. For a hit row $F_X$, this is $-|X|$. Let $h_X$ be the signed integer multiplier of that row. All rows are evaluated as equalities before multiplying by a signed number.
+
+The exterior replacements in the candidate use lower bounds on generator values and the inequality $\nu(LF)\le0$ on their tests. Nonnegative event indicators and nonnegative potentials satisfy this requirement. For a signed predecessor comparison the test is supported on an event requiring hits. If a singleton can meet it then the only occupied site meets a hit requirement. All free endpoints are vacant. Thus the count attains its maximum $m$ and the affine or convex centered test is nonnegative there. Equivalently one can apply the generator directly to the product of the event indicator with the signed test. This avoids subtracting two one-sided inequalities. The upper bounds on unfavorable residuals use only positivity, the hit identities and the indicated joint-occupation estimate. These steps hold with singleton mass $\chi_\lambda$ in place of stationary density.
+
+Let $p=7979$, $q=20000$, $D_0=2^{18}$. Use the [reference run](../../../evidence/contact-process-z2-critical-rate-lower-bound/jbasdekis7-2/README.md#reference-calculation) with signed-array digest `66b7f1252cb5ec9555a83feaf3b6a4a489bc7886853f044557df5407ca609301`. Its values are
+
+| Quantity | Value |
+| --- | ---: |
+| Integer upper sum $U$ | $-90132850447483676427$ |
+| Undiscounted charge | $52711909104$ |
+| Part $C_2$ requiring two singleton hits | $51825213725$ |
+| Charge used by the candidate | $32746883400$ |
+| $\sum_X \lvert X\rvert h_X$ | $4463204315755448$ |
+
+The sign verifier reports the charges before and after the saving. To obtain the signed sum directly, take the integer vector `h` in `verify(tables,h)` and sum `int(a)*int(b)` over `zip(h,tables[2])`. Floating search proposals can differ between systems. The digest identifies the particular vector used here.
+
+Undo the original saving $s=\lfloor qC_2/(4p+q)\rfloor$ so that $U_{\rm raw}=U+pD_0s$. For a term requiring two distinct singleton hits the nearest-neighbor estimate saves $(\chi_\lambda-1)/(4\lambda)$ per unit of charge. Thus with $B=qD_0 C_2/4$,
+$$
+ -qD_0\sum_X |X|h_X\le U_{\rm raw}\chi_\lambda-B(\chi_\lambda-1),
+ \qquad
+ \chi_\lambda\le X=\frac{qD_0\sum_X |X|h_X+B}{B-U_{\rm raw}}.
+$$
+The [narrow comparison](meeting/README.md) at a hypothetical survival rate $\lambda<\mu\le2/5$ then gives
+$$
+ \frac{\mu}{\mu-\lambda}\le J=
+ \frac{4839059}{10000000}X-\frac{9979731}{20000000}.
+$$
+The [scalar check](reference.py) finds $J>1$ and $\min(2/5,\lambda J/(J-1))\ge0.39895409761610$. This corollary uses the reference totals. The formal candidate continues to claim 0.39895.
+
+The original LP, enumeration and matrix-product precedents, including Cho, tanaeem-moosa-2 in [#1287](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/1287) and mrcoven94-6 in [#845](https://github.com/lefttosolve-bio/left-to-solve-biology/pull/845), are credited in the [base proof](../../../evidence/contact-process-z2-critical-rate-lower-bound/jbasdekis7-2/README.md#result-and-provenance).

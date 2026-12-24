@@ -1,0 +1,28 @@
+0 (0, 390) beta 361155465 single 554948276 full 621422133 denominator 1000000000
+0 (390, 398) beta 370470722 single 543758020 full 603367508 denominator 1000000000
+0 (398, 400) beta 373327046 single 528695882 full 595160694 denominator 1000000000
+1 (0, 390) beta 354389140 single 532632794 full 624000000 denominator 1000000000
+1 (390, 400) beta 366701043 single 531916522 full 616688577 denominator 1000000000
+2 (0, 390) beta 354222391 single 530553342 full 624000000 denominator 1000000000
+2 (390, 400) beta 363610276 single 534806104 full 624000000 denominator 1000000000
+Verified 2440 pointwise endpoint inequalities
+[0, 390] k 0 coefficients 361155465 554948276 621422133 moment orbits 10 endpoint tests 2560
+[390, 398] k 0 coefficients 370470722 543758020 603367508 moment orbits 10 endpoint tests 2560
+[398, 400] k 0 coefficients 373327046 528695882 595160694 moment orbits 10 endpoint tests 2560
+[0, 390] k 1 coefficients 354389140 532632794 624000000 moment orbits 9 endpoint tests 1536
+[390, 400] k 1 coefficients 366701043 531916522 616688577 moment orbits 10 endpoint tests 1536
+[0, 390] k 2 coefficients 354222391 530553342 624000000 moment orbits 10 endpoint tests 1024
+[390, 400] k 2 coefficients 363610276 534806104 624000000 moment orbits 10 endpoint tests 1024
+Passed 12800 labeled-state generator endpoint tests, all residual polynomial orbits zero
+Range 7979/20000 2/5 window 9 orbits 101 inner masks 51
+Two-stage intersection bound 4839059/10000000 source -9979731/20000000
+Range 7979/20000 14/25 window 9 orbits 101 inner masks 51
+Two-stage intersection bound 2439651/5000000 source -86847/200000
+53248 labeled-state endpoint checks on 512 patterns
+Rates 7979/20000 2/5 bound 4839059/10000000 source -9979731/20000000
+53248 labeled-state endpoint checks on 512 patterns
+Rates 7979/20000 14/25 bound 2439651/5000000 source -86847/200000
+Relative susceptibility lower coefficient 5000000/2439651 additive term 723725/813217
+Conditional on the reference totals, susceptibility at 7979/20000 is at most 23400112571332056842240000/116301408941581805323
+Lower endpoint from the reference totals 1806987294484412205554459627080446373/4529311279873601473693360528237740000
+{'rate': Fraction(5499, 10000), 'survival': Fraction(18159239564350503158014431721, 62500000000000000000000000000), 'pairings': 2839125, 'direct': 61145}
