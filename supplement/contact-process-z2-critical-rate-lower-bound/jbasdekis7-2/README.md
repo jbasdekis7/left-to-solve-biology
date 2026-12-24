@@ -38,6 +38,24 @@ $$
 $$
 The proof of these limits uses critical extinction. It needs no estimate of the speed of critical extinction.
 
+## Growth on the line
+
+Here $c=\lambda_c(\mathbb Z)$ and $h=1-\lambda/c$. For the critical process from one site, write $M(t)$ for its expected population at time $t$ and $\theta(t)$ for the probability that it is still alive at $t$. For some positive $\varepsilon,\delta,\beta,\kappa$ we obtain
+$$
+ M(t)\gtrsim t^\varepsilon,\qquad
+ t^{-1/2+(\varepsilon+\delta)/2}\lesssim\theta(t)\lesssim t^{-\beta},
+ \qquad
+ \chi_\lambda\gtrsim h^{-4/3-\kappa}.
+$$
+The population estimate holds at each sufficiently large time. The susceptibility estimate concerns the limit $h\downarrow0$. Neither requires existence of critical exponents.
+
+1. [Crossing scales and survival](EXTINCTION-1D.md) and [edge displacement](tubes.md) give the geometric inputs. These adapt prior work on oriented percolation attributed in each proof.
+2. [A lower bound on population](POWER-1D.md) compares paths in a large strip with paths over a shorter interval. It combines variance from resampling spatial columns with the cost of bottlenecks in a time martingale.
+3. [Relative entropy](ENTROPY-1D.md) compares the trajectories at two rates, paying for changes in the birth rate only when an occupied site has a vacant neighbor. This gives the displayed susceptibility estimate.
+4. An alternative [interval comparison](TRANSFER-1D.md) and [fixed-target martingale](LOCAL-HIT-1D.md) also control the derivative of susceptibility. They give $\chi_\lambda+\lambda\chi'_\lambda\lesssim\chi_\lambda^{9/5-\kappa'}$ for some $\kappa'>0$.
+
+These are research proofs for review. The one-dimensional arguments are independent of the numerical claim in [square-lattice candidate 20482](https://github.com/jbasdekis7/left-to-solve-biology/commit/8500e7ad786ee7b2de96b6aa077579cfcef89479).
+
 ## A local calculation at 0.39896
 
 The [updated lower proof](local960/README.md) gives $c\ge 4987/12500$ on the square lattice. The [standalone calculation](local960/run.py) and a [separate integer replay](local960/replay.log) gave $U=-50217619338542454115$. This local trial used a file-backed working array. We have not certified its resource use in the official sandbox. It is separate from both the formal candidate and the quick checks below.
