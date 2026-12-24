@@ -4,6 +4,12 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## Finite-cluster tails and population paths
+
+[The exponential moment of the finite update count](AMENABLE.md) detects nonamenability above the survival threshold on undirected, quasi-transitive networks. A consequence is real analyticity of survival throughout the supercritical interval on these nonamenable networks. The obstruction on amenable graphs uses confined blocks and concerns the update count.
+
+[The moving-parameter theorem](networks/WINDOW.md) gives population trajectories at and near zero growth on directed networks whenever a finite-time operator norm is below one at zero growth. Under conditioning on survival to a fixed rescaled time, the limiting type counts are multiples of one branching diffusion excursion. The argument also determines the leading order of survival, susceptibility and an external-field transform for simultaneous variation of the rates.
+
 ## Growth at all positive rates on two classes of networks
 
 For [unimodular hyperbolic networks with a nonamenable underlying graph](networks/HYPER-EIGEN.md) and [Cayley graphs of groups with infinitely many ends](networks/ENDS.md), we obtain uniqueness and convergence for the normalized dual eigenmeasure and continuous, strictly signed growth derivatives throughout positive rate space. The second result covers free products of two infinite finitely generated groups with arbitrary finite generating set. In both cases we allow directed rates under the stated irreducibility assumptions. At zero growth the connection matrix has exponentially decaying operator norm. The proofs use a geometric separation argument and control intersections of two independent configurations.
