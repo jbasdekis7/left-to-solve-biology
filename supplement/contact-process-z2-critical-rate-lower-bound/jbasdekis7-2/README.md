@@ -121,6 +121,15 @@ Between two times when every crossing must pass through a single site, we try to
 
 In one dimension, let $R_t$ be the rightmost occupied site at time $t$ from an initially full left half-line. The [edge argument](EDGE-1D.md) gives $\operatorname{Var}(R_t)\ge a t^{1+\epsilon}$ for some $a,\epsilon>0$ at criticality and all sufficiently large $t$. It uses mutually orthogonal tests at different distances behind the moving edge. The expected time to extinction on $N$ sites is at most $C N^{2/(1+\epsilon)}$. These statements address questions discussed on p. 1305 of [Durrett, Schonmann and Tanaka (1989)](https://sites.math.duke.edu/~rtd/reprints/paper50.pdf). The same proof strengthens the [spatial length estimates](SCALING-1D.md) on both sides of the transition to powers strictly above $2/3$ in the conventions specified there. These analytic arguments are offered for external review.
 
+## A stronger two-sided estimate on the square lattice
+
+The [mixed martingale proof](mixed.md) improves the leading power once more. Using the notation of the dyadic argument, for each fixed $k\ge2$,
+$$
+ \lim_{h\downarrow0}
+ \frac{h\chi_\lambda}{(\log(1/h))^{1/3}\mathcal L_k(1/h)^{5/6}}=\infty.
+$$
+The test records a pair of times and sites through which all successful paths pass, one on each side of an interval. Its mixed change upon deleting two potential crossing sites can have either sign. A negative contribution forces an interval without any unique cut. Accounting for those intervals across groups of scales improves the bound. A power strictly above one in $1/h$ remains open.
+
 ## A local calculation at 0.39896
 
 The [updated lower proof](local960/README.md) gives $c\ge 4987/12500$ on the square lattice. The [standalone calculation](local960/run.py) and a [separate integer replay](local960/replay.log) gave $U=-50217619338542454115$. This local trial used a file-backed working array. We have not certified its resource use in the official sandbox. It is separate from both the formal candidate and the quick checks below.
