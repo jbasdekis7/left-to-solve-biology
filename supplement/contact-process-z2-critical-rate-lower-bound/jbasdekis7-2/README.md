@@ -62,6 +62,10 @@ The [harmonic function and finite tests](networks/GROWTH.md) apply to infinite c
 
 The paper gives two sources of these bounds. For the square lattice one can use decay of the probability of reaching a distant boundary. On unimodular graphs with a uniform volume expansion bound, transport of the expected number of occupied sites gives the growth directly. This yields critical extinction and finite rational tests with a prescribed relative error, for instance on products of a regular tree and an integer lattice. The threshold is for global survival.
 
+## When the critical rate is determined by a finite neighborhood
+
+Suppose a transitive graph has the [two-coordinate projection and symmetries](PROJECTION.md) specified in the proof. The fibers can be infinite. Agreement of unlabelled rooted balls through radius $n$ controls the relative error of the two thresholds by $O_D((\log n)^{-1/M})$, with $M=31\cdot 2^{45}$. This applies to the standard discrete Heisenberg graph and to products of the square lattice with any bounded-degree transitive graph. For $\mathbb Z^d$ times a finite transitive graph of order $b$, $d\ge2$, the error improves to $O_{D,d,b}((\log n)n^{-1/((d+1)(M+1))})$ using an ordinary degree-$n$ update polynomial.
+
 ## Steering toward a target in expectation
 
 The [expected displacement proof](DRIFT.md) reduces the constant in the three square-lattice expansions to $M=31\cdot2^{45}$. It only requires an average drift toward the next waypoint. The [rational checks](drift.py) verify, in particular, that the total failure bound before truncating in time is below $1/200$. Even this sharper exponent is far too small to yield useful decimal places by direct truncation.
