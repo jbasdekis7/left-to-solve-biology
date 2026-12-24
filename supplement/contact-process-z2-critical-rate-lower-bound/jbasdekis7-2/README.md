@@ -38,6 +38,24 @@ $$
 $$
 The proof of these limits uses critical extinction. It needs no estimate of the speed of critical extinction.
 
+## A smaller upper endpoint and estimates on the square lattice
+
+For the [marked-pair proof](upper/marked/markwin_packet.md) we keep track of whether a retained pair on one diagonal has at most one site adjacent to a retained singleton on the next. The resulting transition counts prove
+$$
+ c\le\frac{8}{15},\qquad
+ \Pr_{8/15}^{\{0\}}(\text{survival forever})\ge
+ \frac{27991152717305968726148437863}{10^{29}}>0.2799.
+$$
+Run `python3 -IS upper/marked/markwin_compact.py` for the [standalone integer check](upper/marked/markwin_compact.py) or `bash upper/marked/check.sh` for two additional implementations, the checks of the marking rules and negative controls. The proof adapts the diagonal method in [candidate 20482](https://github.com/jbasdekis7/left-to-solve-biology/commit/8500e7ad786ee7b2de96b6aa077579cfcef89479) and its cited matrix precedents. The candidate itself remains unchanged.
+
+A separate [analytic argument](plateau.md) gives the following upper bounds at and just above the survival threshold, in every spatial dimension $d\ge2$. For some $C,a>0$ depending on the dimension,
+$$
+ \Pr_c^{\{0\}}(\text{ever reach distance }R)\le C e^{-a\sqrt{\log R}},\quad
+ \Pr_c^{\{0\}}(\xi_t\ne\varnothing)\le C e^{-a(\log t)^{1/3}},\quad
+ \Pr_{c+u}^{\{0\}}(\text{survival forever})\le C e^{-a(\log(1/u))^{1/3}}
+$$
+for maximum-norm distance, large $R,t$ and small $u>0$. It uses the block-construction idea of [Bezuidenhout and Grimmett](https://doi.org/10.1214/aop/1176990627). Applying it to the square lattice [strengthens the two limits above](consecutive.md). The factor $\log\log t$ can be replaced by the product of the second through the $k$-th iterated logarithms of $t$ for every fixed $k\ge2$, and likewise with $t=1/h$ in the second limit. These proofs and the numerical arguments are open for independent review.
+
 ## Growth on the line
 
 Here $c=\lambda_c(\mathbb Z)$ and $h=1-\lambda/c$. For the critical process from one site, write $M(t)$ for its expected population at time $t$ and $\theta(t)$ for the probability that it is still alive at $t$. For some positive $\varepsilon,\delta,\beta,\kappa$ we obtain
