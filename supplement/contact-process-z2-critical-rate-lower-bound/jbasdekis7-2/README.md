@@ -4,6 +4,16 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## A square-summability criterion without a quotient
+
+[The Hilbert space proof](networks/HILBERT-GAP.md) characterizes
+exponential operator decay around the global threshold on nonamenable,
+unimodular networks with finitely many vertex types. It is equivalent
+to square summability of the rows of both integrated pair matrices
+$\int P_tP_t^\top\,dt$ and $\int P_t^\top P_t\,dt$ at criticality.
+This works for directed rates. The proof detects spatial variation of
+a vector-valued harmonic function using recoveries at isolated sites.
+
 ## Exponential accuracy from one finite neighborhood
 
 [An explicit locality estimate](networks/LOCALITY.md) bounds the difference
