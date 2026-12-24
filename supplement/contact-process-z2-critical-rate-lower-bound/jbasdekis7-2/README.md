@@ -4,6 +4,10 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## Periodic networks with directed edges
+
+A [moving-box construction](networks/PERIODIC.md) gives converging two-sided tests for any strongly connected finite-range periodic network on $\mathbb Z^d$ with a finite cell, rational positive recovery rates and rational nonnegative arrow weights. It includes asymmetric arrows and different types of sites. The proof balances opposite sides by changing the velocity of the box. It gives a procedure for certifying any requested precision in the global threshold, along with a computable time after which critical survival falls below any prescribed tolerance. No estimate of running time is claimed.
+
 ## A quantitative calculation on trees with finite fibers
 
 For the Cartesian product of a regular tree of degree $d\ge3$ and any finite connected transitive graph, [a stopped variance estimate](networks/TREE.md) gives explicit positive constants $a,C$ such that the probability of remaining alive at criticality until time $t\ge1$ lies between $a/t$ and $C/t$. The proof assigns disjoint regions in the tree to starting points and bounds the variance contributed by recoveries. For each fixed product the radius needed for an exit calculation with relative error of order $\epsilon$ is at most a constant times $1/\epsilon$. The finite state space can still be enormous.
