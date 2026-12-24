@@ -4,6 +4,12 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## Exponential convergence for directed populations
+
+[An extra-site coupling](networks/EXPONENTIAL.md) proves exponential convergence of normalized expectations in a neighborhood of zero growth satisfying the one-time norm test. The old population keeps its own clocks, and corrections involve only the size of descendants of the added site. This applies to the means from every finite starting set with a common relative error bound. It also gives a Poisson equation with an exponential estimate averaged over updates.
+
+The [sharper remainder](CUBIC.md) improves the error in the exponential moment boundary to $O(|r_p|^3)$ and in the scaled logarithmic transform to $O(\epsilon)$, using the moving variance and reward coefficients.
+
 ## The exponential tail rate near zero growth
 
 On directed networks satisfying the connection norm assumption, the [quadratic tail calculation](QUADRATIC.md) gives the exponential moment boundary of finite total occupied time, update count, or any fixed nonnegative combination of the two. As growth $r_p$ approaches zero the boundary is $r_p^2/(2v_p M_p)+O(|r_p|^{2+\zeta})$ with $\zeta>0$, using the normalized variance and reward coefficients defined there. At zero growth the probability of exceeding $n$ has order $n^{-1/2}$ with an explicit leading coefficient. The proof uses a time average in the exponent and a bounded oscillating test to certify divergence.
