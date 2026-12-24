@@ -4,6 +4,12 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## Directed finite intervals and quotients onto free groups
+
+[Directed expansion and duality](networks/DIRECTED.md) give the same survival threshold for the forward and reversed processes under a unimodular group with finitely many vertex orbits. A supplied expansion bound yields a finite calculation with relative enclosure width $2^{-n}$. We also obtain analyticity away from the threshold on the expanding graphs.
+
+For [a free quotient](networks/FREE-QUOTIENT.md) and [the finite-orbit version](networks/LARGE.md), we prove a strict gap between survival and repeated returns on every Cayley graph of a finitely generated large group, with symmetric positive rates. The proof counts occupation over fibers of the quotient. It allows infinite fibers, for example on $F_2\times H$ with arbitrary finitely generated $H$.
+
 ## Finite-cluster tails and population paths
 
 [The exponential moment of the finite update count](AMENABLE.md) detects nonamenability above the survival threshold on undirected, quasi-transitive networks. A consequence is real analyticity of survival throughout the supercritical interval on these nonamenable networks. The obstruction on amenable graphs uses confined blocks and concerns the update count.
