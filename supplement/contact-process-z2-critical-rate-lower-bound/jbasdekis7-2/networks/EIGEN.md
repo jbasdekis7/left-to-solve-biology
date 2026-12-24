@@ -178,7 +178,7 @@ The expectation is at least $p_R |A|(a/C_0-O(e_R))$. For an edge orbit $i$ choos
 
 ## 5. The intersection formula on groups
 
-Assume the graph is a Cayley graph of a countable group with identity $o$, with left-invariant rates. There is one vertex orbit and one recovery rate $d$. By reversal, the dual connection matrix is the transpose. All row and column sums coincide by translations, so growth rates and the gap condition agree for the two dynamics. Denote by $\mu$ the original eigenmeasure and by $\nu$ the dual one, each normalized at $o$. Let $A,B$ be drawn independently from $\mu,\nu$ conditioned respectively to contain $o$. Then
+Assume the graph is a Cayley graph of a countable group with identity $o$, with left-invariant rates. Take the symmetry group here to consist of the left translations. If several edge rates are tied together, add their individual derivatives. There is one vertex orbit and one recovery rate $d$. By reversal, the dual connection matrix is the transpose. All row and column sums coincide by translations, so growth rates and the gap condition agree for the two dynamics. Denote by $\mu$ the original eigenmeasure and by $\nu$ the dual one, each normalized at $o$. Let $A,B$ be drawn independently from $\mu,\nu$ conditioned respectively to contain $o$. Then
 $$
  \boxed{\displaystyle -\partial_d r=
  \frac{\Pr(A\cap B=\{o\})}{\mathbb E[1/|A\cap B|]}} . \tag{7}

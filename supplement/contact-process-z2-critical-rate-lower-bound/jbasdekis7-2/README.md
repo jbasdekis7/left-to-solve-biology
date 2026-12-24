@@ -4,6 +4,10 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## Enclosing the growth rate and differentiating the threshold
+
+The [finite-time upper and lower tests](networks/SQUEEZE.md) use mean populations at times $0,T,\ldots,nT$ and one upper bound on the connection operator norm at time $T$. Under the stated strict condition, both converge to the exponential growth rate with error $O(1/n)$. A certified norm below one over a bracket allows a terminating search for the survival threshold. The same condition at criticality gives the partial derivatives of the threshold with respect to arrow weights and recovery rates.
+
 ## Global and local survival on hyperbolic graphs
 
 The [hyperbolic graph argument](networks/HYPERBOLIC.md) separates the two thresholds on every connected, locally finite, quasi-transitive, nonamenable Gromov hyperbolic graph. It uses Hutchcroft's geometry of finite sets and bounds the mass of the connection kernel in a distant direction by counting initial segments of geodesics. A strict operator bound persists above the global threshold. In particular the population and growth results below apply on this class. The proof is qualitative and leaves the full nonamenable case open.
