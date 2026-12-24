@@ -26,6 +26,10 @@ The [harmonic function and finite tests](networks/GROWTH.md) apply to infinite c
 
 The paper gives two sources of these bounds. For the square lattice one can use decay of the probability of reaching a distant boundary. On unimodular graphs with a uniform volume expansion bound, transport of the expected number of occupied sites gives the growth directly. This yields critical extinction and finite rational tests with a prescribed relative error, for instance on products of a regular tree and an integer lattice. The threshold is for global survival.
 
+## Four arcs for spatial contraction
+
+In the [square-specific argument](QUARTERS.md), the contraction constant $M$ used in both threshold series can be reduced to $27\cdot 2^{75}<2^{80}$. The proof uses four arcs of the boundary, steers a seed from one arc to the next and counts failures along disjoint strips in a fixed direction. The [arithmetic script](quarters.py) checks the numerical margins. The new radius prescription remains impractical for direct computation.
+
 ## An exact expansion with a prescribed error
 
 The [boundary calculation](EXACT.md) specifies finite algebraic numbers $a_n$ independently of the unknown threshold. For every $n\ge1$ it gives
