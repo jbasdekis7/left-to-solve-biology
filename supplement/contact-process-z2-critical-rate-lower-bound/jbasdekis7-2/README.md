@@ -110,6 +110,17 @@ This increases the power of the iterated logarithm product from $5/8$ to $7/8$. 
 
 In one spatial dimension, [a moment estimate](MOMENTS-1D.md) gives $\chi_\lambda+\lambda\chi'_\lambda\lesssim\chi_\lambda^{7/4-\kappa}$ for some $\kappa>0$. The [spatial and temporal correlation lengths](SCALING-1D.md) defined by inverse exponential decay rates satisfy $\xi_\perp\gtrsim h^{-4/7-\kappa_1}$ and $\xi_\parallel\gtrsim h^{-1-\kappa_2}$ for some $\kappa_1,\kappa_2>0$. The [cluster volume argument](FIELD-1D.md) gives bounds for all positive integer moments below the transition. At criticality, with spontaneous occupation rate $f$ per site, it also gives a stationary density at least $a f^{1/3-\kappa_3}$ at small $f$ for some $a,\kappa_3>0$. These statements refer to the nearest-neighbor process on the line.
 
+## Linear prediction on the square lattice and fluctuations on the line
+
+The [dyadic argument](dyadic.md) strengthens the square-lattice conclusion above to
+$$
+ \lim_{h\downarrow0}
+ \frac{h\chi_\lambda}{(\log(1/h))^{1/4}\mathcal L_k(1/h)^{7/8}}=\infty .
+$$
+Between two times when every crossing must pass through a single site, we try to predict the later position by continuing a past displacement. Squared deviations of a smoothed path from its chords have a bounded sum across scales. On intervals with many pairs of such times we can afford larger errors.
+
+In one dimension, let $R_t$ be the rightmost occupied site at time $t$ from an initially full left half-line. The [edge argument](EDGE-1D.md) gives $\operatorname{Var}(R_t)\ge a t^{1+\epsilon}$ for some $a,\epsilon>0$ at criticality and all sufficiently large $t$. It uses mutually orthogonal tests at different distances behind the moving edge. The expected time to extinction on $N$ sites is at most $C N^{2/(1+\epsilon)}$. These statements address questions discussed on p. 1305 of [Durrett, Schonmann and Tanaka (1989)](https://sites.math.duke.edu/~rtd/reprints/paper50.pdf). The same proof strengthens the [spatial length estimates](SCALING-1D.md) on both sides of the transition to powers strictly above $2/3$ in the conventions specified there. These analytic arguments are offered for external review.
+
 ## A local calculation at 0.39896
 
 The [updated lower proof](local960/README.md) gives $c\ge 4987/12500$ on the square lattice. The [standalone calculation](local960/run.py) and a [separate integer replay](local960/replay.log) gave $U=-50217619338542454115$. This local trial used a file-backed working array. We have not certified its resource use in the official sandbox. It is separate from both the formal candidate and the quick checks below.
