@@ -56,6 +56,16 @@ $$
 $$
 for maximum-norm distance, large $R,t$ and small $u>0$. It uses the block-construction idea of [Bezuidenhout and Grimmett](https://doi.org/10.1214/aop/1176990627). Applying it to the square lattice [strengthens the two limits above](consecutive.md). The factor $\log\log t$ can be replaced by the product of the second through the $k$-th iterated logarithms of $t$ for every fixed $k\ge2$, and likewise with $t=1/h$ in the second limit. These proofs and the numerical arguments are open for independent review.
 
+## Polynomial estimates in every dimension $d\ge2$
+
+A [stronger proof](polynomial.md) upgrades the preceding spatial and temporal estimates to powers. At the critical per-neighbor rate in dimension $d$, with $\pi(R)$ the probability of ever reaching maximum-norm distance $R$ from the origin and $\theta(t)$ the survival probability to time $t$, we obtain for some $\beta\in(0,1/2)$
+$$
+ \pi(R)\le C R^{-\beta},\qquad
+ \theta(t)\le C t^{-\beta/(d+2-\beta)},\qquad
+ \rho(c+u)\le C u^{\beta/(d+1-\beta)} .
+$$
+Here $\rho$ denotes survival forever from one site. A second moment bound allows trials starting at consecutive distances. Translating the target of a hitting probability martingale converts the spatial bound into a time bound. The [last two sections](polynomial.md#7-a-comparison-above-the-survival-threshold) compare rates and give power bounds for total occupied time and response to spontaneous arrivals. No existence of critical exponents is assumed.
+
 ## Growth on the line
 
 Here $c=\lambda_c(\mathbb Z)$ and $h=1-\lambda/c$. For the critical process from one site, write $M(t)$ for its expected population at time $t$ and $\theta(t)$ for the probability that it is still alive at $t$. For some positive $\varepsilon,\delta,\beta,\kappa$ we obtain
