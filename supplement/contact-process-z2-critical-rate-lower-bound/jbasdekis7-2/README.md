@@ -4,6 +4,14 @@ Supplement to [Left to Solve candidate 20469](https://github.com/jbasdekis7/left
 
 Use recovery rate one and per-neighbor rate $\lambda$. From a singleton let $\chi_\lambda$ be the expected integral of the number of occupied sites over time. Put $c=\lambda_c(\mathbb Z^2)$.
 
+## Survival below one half
+
+[Corrections over six consecutive diagonals](upper/bridge/README.md) in the four-color comparison give
+$$
+ c\le\frac{2499999}{5000000}=0.4999998 .
+$$
+From a singleton the probability of survival at this rate is at least $3105996594721157467156305952809/12500000000000000000000000000000>0.24847$. Three exact integer programs accept the certificate directly at this rate, over 108,244,735 pairings representing all $16^7$ words of seven rows. Run `python3 -IS upper/bridge/endpoint.py` or `bash upper/bridge/check.sh`. The table is valid on a [rational interval of rates](upper/bridge/bridge500-interval.log) containing both $0.4999998$ and $1/2$. The certificate was found with Codex GPT-6. The direct check below one half and later additions to this folder were prepared with Claude Code (Claude Opus 5.6).
+
 ## The same gap from the mean population alone
 
 [The population criterion](networks/CAPACITY.md) proves an equivalence

@@ -1,0 +1,32 @@
+vacuum_six quickcheck rejected six-row shift
+vacuum_six cross rejected six-row types
+bad_power quickcheck rejected six-row shift
+bad_power cross rejected six-row exponents
+amplify_six quickcheck rejected negative pairing
+amplify_six cross rejected negative pairing
+first_lag quickcheck rejected negative pairing
+first_lag cross rejected negative pairing
+backward_lag quickcheck rejected negative pairing
+backward_lag cross rejected negative pairing
+vacuum_lag quickcheck rejected vacuum quad
+vacuum_lag cross rejected vacuum lag
+shift quickcheck rejected negative pairing
+shift cross rejected negative pairing
+vacshift quickcheck rejected vacuum shift
+vacshift cross rejected vacuum bias
+reflected quickcheck rejected negative pairing
+reflected cross rejected negative pairing
+reflected_vacuum quickcheck rejected vacuum shift
+reflected_vacuum cross rejected vacuum bias
+marked quickcheck rejected product
+marked cross rejected negative right product
+vacuum quickcheck rejected vacuum gauge
+vacuum cross rejected F_00
+invalid_basis quickcheck rejected row ratio
+invalid_basis cross rejected product outside cone
+transfer quickcheck rejected product
+transfer cross rejected negative right product
+gauge quickcheck rejected negative pairing
+gauge cross rejected negative pairing
+lower_rate quickcheck rejected negative pairing
+lower_rate cross rejected negative pairing
