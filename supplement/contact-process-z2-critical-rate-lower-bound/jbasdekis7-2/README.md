@@ -20,6 +20,30 @@ $$
 $$
 where $\rho$ is the survival probability of one site. The constant $\kappa_d$ is explicit, does not depend on the rate and stays bounded as $d$ grows. For $d\ge15$ this contradicts the path bound H2 in a public reduction of a question of Fernley and Jacob, namely whether the infection can survive while the infected set does not percolate. The question itself stays open.
 
+## Comparing nearby infection rates
+
+Three short files, each with a complete proof, compare the process at two rates or in two graphs. They need no planar geometry.
+
+[Conditioning on failure](CONDITIONING.md). Condition the process at rate $\lambda$ on not travelling distance $n+m$. It still dominates, up to distance $n$, a process at a slightly smaller rate. On every infinite connected graph of bounded degree, if $\pi_c(m)\le\delta/(4c)$ for one $m$, then
+$$
+ \pi_{c-\delta}\big((i+1)m\big)\le2^{-i}\frac{\delta}{3c}\qquad(i\ge0),
+$$
+and the same holds in time with the factor $16/9$. On the square lattice this turns [the critical decay](WAYPOINT.md) into an explicit power law for the correlation length below $c$.
+
+[Relative entropy](RELATIVE-ENTROPY.md). For an infinite connected transitive graph and $\lambda<c$ the survival probability satisfies
+$$
+ \rho_{\lambda'}\le\frac12\Big(\frac{\lambda'-\lambda}{\lambda}\Big)^2\big(\chi(\lambda)-1\big)\qquad(\lambda'>\lambda).
+$$
+So a bound $\chi(c-\varepsilon)\le C\varepsilon^{-g}$ with $1\le g<2$ would give critical extinction with an explicit rate, $p_c(t)=O\big(((\log t)/t)^{(2-g)/g}\big)$. The same inequality shows that a finite test which succeeds at $c+\varepsilon$ must use at least a constant times $\varepsilon^{-2}$ units of space-time.
+
+[Exponential growth](networks/EXPONENTIAL-GROWTH.md). On every infinite quasi-transitive graph of exponential growth the critical process does not survive locally. For transitive graphs $G_n\to G$ with uniform exponential growth, $c(G)\le\liminf c(G_n)\le\limsup c(G_n)\le c_{\rm loc}(G)$.
+
+## Finite tests that prove survival
+
+[Two tests with independent boxes](SURVIVAL-TESTS.md). Each test asks for the probability of one event in two independent finite space-time boxes. If this probability is less than $1/8$, then $\lambda>c(\mathbb Z^2)$. The file also gives versions for strips and cylinders, and the protocol for a statistical bound with a rigorous error probability. It contains no numerical bound.
+
+[The tests succeed at every rate above the threshold](SURVIVAL-TESTS-COMPLETE.md). For $\lambda>c$ the failure probability in boxes of side $2n$ is at most $n^{-B}$ for all large $n$ and all times between $n^{1+\varepsilon}$ and $n^B$. The proof quotes a theorem of T. S. Mountford (1999) on lifetimes. Its main step is a coupling lemma that holds at every rate.
+
 ## The same gap from the mean population alone
 
 [The population criterion](networks/CAPACITY.md) proves an equivalence
