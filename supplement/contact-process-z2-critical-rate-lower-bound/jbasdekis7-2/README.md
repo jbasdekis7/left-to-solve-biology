@@ -20,6 +20,20 @@ $$
 $$
 where $\rho$ is the survival probability of one site. The constant $\kappa_d$ is explicit, does not depend on the rate and stays bounded as $d$ grows. For $d\ge15$ this contradicts the path bound H2 in a public reduction of a question of Fernley and Jacob, namely whether the infection can survive while the infected set does not percolate. The question itself stays open.
 
+## One long-lived box proves survival
+
+[One long-lived finite box](LIFETIME.md). Let $\sigma_n$ be the extinction time of the process inside a cube of side $n$ in $\mathbb Z^d$, started from full occupation. Let $\beta=\max(2d,d+2)$. If
+$$
+ \mathbb E_\lambda\sigma_n\ge\frac{2^{59}d^44^dn^\beta}{\lambda}
+$$
+for one $n\ge2$, then $\lambda>c(\mathbb Z^d)$. The rate is not increased and nothing is assumed about other boxes. At the critical rate therefore $n/(125\cdot4^d)\le\mathbb E_c\sigma_n<2^{59}d^44^dn^\beta/c$. On the square lattice the upper power is $4$. The file also gives a finite test below $c$, and for $d\ge2$ a sequence of algebraic numbers above $c$ which converges to $c$.
+
+## Strict monotonicity under covers, products and new edges
+
+[Strict monotonicity](networks/STRICT.md). A finite critical rate strictly decreases, with an explicit factor, if a network is replaced by a cover or a product or gets new arrows, and the change is felt within a bounded distance of every site. For example $c(S\square H)\le(1-1/(72\Delta+36))c(S)$ for every infinite connected graph $S$ of maximal degree $\Delta$ and every connected graph $H$ of bounded degree with at least two vertices. For Cayley graphs $c(\Gamma)<c(\Gamma/N)$ for every normal subgroup $N\ne1$ of infinite index. Nothing is assumed about growth or amenability. A consequence is a finitely presented group whose critical rate is not a computable number.
+
+[A second proof for quotients](networks/STRICT-QUOTIENT.md) uses a harmonic function on the quotient and a bound for the critical mean population.
+
 ## Comparing nearby infection rates
 
 Three short files, each with a complete proof, compare the process at two rates or in two graphs. They need no planar geometry.
