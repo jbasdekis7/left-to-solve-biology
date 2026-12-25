@@ -20,7 +20,7 @@ Three exact integer programs accept, with the same $\delta$, 603 transition case
 
 | program | method | output |
 |---|---|---|
-| [endpoint.py](endpoint.py), which calls [bridge500_compact.py](bridge500_compact.py) | standalone, data inside, packed integers | [log](subhalf-compact.log) |
+| [endpoint.py](endpoint.py), which calls [bridge500_compact.py](bridge500_compact.py) | standalone, data inside, packed integers | [log](subhalf-compact.log), [repeat run from this folder](endpoint.log) |
 | [quickcheck.py](quickcheck.py) with [bridge_subhalf.json](bridge_subhalf.json) | dense matrices | [log](subhalf-dense.log) |
 | [cross.py](cross.py) with the same table | sparse actions, every pairing directly | [log](subhalf-cross.log) |
 
