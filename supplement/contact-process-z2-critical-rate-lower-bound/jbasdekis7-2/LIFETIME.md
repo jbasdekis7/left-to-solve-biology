@@ -226,7 +226,7 @@ Together with Theorem 3 this gives two finite tests with one number each. If $d\
 
 * No numerical bound for $c(\mathbb Z^2)$ is derived. The constant $2^{67}$ in dimension two is far too large for a computation.
 * We do not claim that the exponent $\beta$ is the true order of the critical lifetime. In dimension one Durrett, Schonmann and Tanaka (1989) prove that $\sigma_n$ lies between $an$ and $bn^4$ with probability tending to one, for all $a,b>0$.
-* Corollary 4 gives no rate of convergence.
+* Corollary 4 gives no rate of convergence. For $d\ge2$ a bound $C'n^{-1/M}$ for $\lambda_n-c$, with an astronomically large $M$, is proved in [LIFETIME-WINDOW.md](LIFETIME-WINDOW.md). That file uses Theorem 1 above and has had no outside review either.
 * Theorem 1 uses translations and symmetric rates of $\mathbb Z^d$. Nothing is said about other graphs.
 
 ## References

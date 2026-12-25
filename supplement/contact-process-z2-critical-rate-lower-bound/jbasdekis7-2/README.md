@@ -28,6 +28,22 @@ $$
 $$
 for one $n\ge2$, then $\lambda>c(\mathbb Z^d)$. The rate is not increased and nothing is assumed about other boxes. At the critical rate therefore $n/(125\cdot4^d)\le\mathbb E_c\sigma_n<2^{59}d^44^dn^\beta/c$. On the square lattice the upper power is $4$. The file also gives a finite test below $c$, and for $d\ge2$ a sequence of algebraic numbers above $c$ which converges to $c$.
 
+## Finite tests: how large the box must be, and what they cannot do
+
+[The lifetime test above the threshold](LIFETIME-WINDOW.md). For $d\ge2$ there are constants $C,M$ that depend only on $d$ with $\mathbb E_{c+\delta}\sigma_n\ge e^{\sqrt n}$ for all $0<\delta\le1$ and $n\ge C\delta^{-M}$. So the test of [LIFETIME.md](LIFETIME.md) succeeds in a box of polynomial size, and its rates $\lambda_n$ satisfy $c<\lambda_n\le c+C'n^{-1/M}$. The exponent $M$ is astronomically large, so this is not a practical method.
+
+[A population cap below the threshold](POPULATION-CAP.md). On an infinite connected transitive graph, if $K$ times the probability that the population from one site reaches $K$ is less than one for one $K$, then $\lambda<c$. Such a $K$ exists at every rate below $c$. The file also gives a sequential statistical test with a rigorous error probability.
+
+[Finite lower certificates](LOWER-CERTIFICATES.md). The stationarity equations for the subsets of a box of radius $r-1$ prove $\lambda<c$ at every rate $\lambda<c(1-\pi_c(r))$ on the square lattice. Conversely, equations of range $R$ leave a gap of at least $e^{-8CR^2}$.
+
+[Finite matrix products](MATRIX-PRODUCTS.md). A matrix product with finite matrices which clusters is never a certificate for survival on $\mathbb Z\times S$, $S$ finite, at any rate.
+
+## Surviving infections merge, and one gap for many groups
+
+[Coalescence](networks/COALESCENCE.md). On a finite graph, at every infection rate, two infections that both live long are joined, except with exponentially small probability in the number of time windows. On a transitive graph one finite set with a long enough lifetime forces local survival at the same rate.
+
+[One gap for all groups with $d$ generators and a nonabelian free quotient](networks/UNIFORM-GAP.md). One $\varepsilon>0$ and one decay rate serve all these groups, and their thresholds depend on the generators only through a ball, up to an exponentially small error in its radius. The proof uses a theorem of N. Ozawa (2026).
+
 ## Strict monotonicity under covers, products and new edges
 
 [Strict monotonicity](networks/STRICT.md). A finite critical rate strictly decreases, with an explicit factor, if a network is replaced by a cover or a product or gets new arrows, and the change is felt within a bounded distance of every site. For example $c(S\square H)\le(1-1/(72\Delta+36))c(S)$ for every infinite connected graph $S$ of maximal degree $\Delta$ and every connected graph $H$ of bounded degree with at least two vertices. For Cayley graphs $c(\Gamma)<c(\Gamma/N)$ for every normal subgroup $N\ne1$ of infinite index. Nothing is assumed about growth or amenability. A consequence is a finitely presented group whose critical rate is not a computable number.
